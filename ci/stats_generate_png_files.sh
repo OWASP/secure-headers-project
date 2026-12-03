@@ -9,6 +9,7 @@
 #   https://github.com/mermaid-js/mermaid-cli/blob/master/.github/workflows/test.yml#L24
 #   https://mermaid.js.org/config/theming.html
 #########################################################################
+export PUPPETEER_LAUNCH_OPTIONS='{"args":["--no-sandbox","--disable-setuid-sandbox"]}'
 # Constants
 MERMAID_CONFIG_FILE_LOCATION="$(pwd)/stats_mermaid_config.json"
 IMAGE_FOLDER_LOCATION="../mainsite/assets/tab_stats_generated_images"
