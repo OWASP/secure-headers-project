@@ -17,8 +17,6 @@ echo '{"args":["--no-sandbox","--disable-setuid-sandbox"]}' > "$PUPPETEER_CONFIG
 echo "[i] MERMAID_CONFIG_FILE_LOCATION => $MERMAID_CONFIG_FILE_LOCATION"
 file $MERMAID_CONFIG_FILE_LOCATION
 # Generate images
-# We use aa-exec since Ubuntu 24.04's AppArmor profile blocks the use of puppeteer otherwise
-# See https://github.com/puppeteer/puppeteer/issues/12818
 cd $IMAGE_FOLDER_LOCATION
 for mmd_file in *.mmd
 do
