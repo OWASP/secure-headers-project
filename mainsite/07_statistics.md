@@ -14,7 +14,7 @@ permalink: /statistics/
 
 
 
-📅 Last update: 12/03/2026 at 05:20:22 - Domains analyzed count: 250000.
+📅 Last update: 12/03/2026 at 05:28:00 - Domains analyzed count: 250000.
 
 ## Global usage of secure headers
 
