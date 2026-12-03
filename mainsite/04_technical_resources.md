@@ -40,6 +40,7 @@ permalink: /technical-resources/
 | **shcheck** | A basic tool to check security headers of a website. | [👩‍💻](https://github.com/santoru/shcheck) |
 | **security-headers-action** | GitHub Action that grades the HTTP security headers (HSTS, CSP, framing, nosniff, cookies) of URLs in CI. No dependencies, no external API. | [👩‍💻](https://github.com/Excession-Labs/security-headers-action) |
 | **Keybrum Security Headers Checker** | Free web tool that scans a site's HTTP response for CSP, HSTS, X-Frame-Options and more, with a grade and the fix for Next.js, Vercel and Netlify. | [🌎](https://keybrum.com/tools/security-headers-checker) |
+| **Squish Security Headers Checker** | Free, no-signup web tool that grades the HTTP security headers that matter, including HSTS and CSP, on whether each one actually does its job. | [🌎](https://squish.co/tools/security-headers/) |
 
 ## Development Libraries
 
