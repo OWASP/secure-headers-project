@@ -7,7 +7,7 @@ permalink: /technical-references-dashboard/
 
 # Technical References Dashboard
 
-> 📅 Last verification (UTC): 2026-12-03 12:06:17
+> 📅 Last verification (UTC): 2026-12-04 12:25:02
 
 ## GitHub repositories health status
 
@@ -37,13 +37,13 @@ Project reaching the 🟥 status **are removed**.
 | `2026-09-30T20:05:46Z` (3 months ago) | 🟩 | [OWASP/www-project-randomized-header-channel-for-csrf-protection/tree/main/resources/security-headers](https://github.com/OWASP/www-project-randomized-header-channel-for-csrf-protection/tree/main/resources/security-headers) |
 | `2026-11-10T13:01:34Z` (1 months ago) | 🟩 | [unrolled/secure](https://github.com/unrolled/secure) |
 | `2026-11-11T09:21:35Z` (1 months ago) | 🟩 | [mozilla/django-csp](https://github.com/mozilla/django-csp) |
-| `2026-11-13T17:39:06Z` (1 months ago) | 🟩 | [GaProgMan/OwaspHeaders.Core](https://github.com/GaProgMan/OwaspHeaders.Core) |
 | `2026-11-23T18:17:55Z` (1 months ago) | 🟩 | [TypeError/secure](https://github.com/TypeError/secure) |
 | `2026-11-25T20:39:53Z` (1 months ago) | 🟩 | [spatie/laravel-csp](https://github.com/spatie/laravel-csp) |
 | `2026-11-27T12:01:59Z` (1 months ago) | 🟩 | [drwetter/testssl.sh](https://github.com/drwetter/testssl.sh) |
 | `2026-11-27T16:58:41Z` (1 months ago) | 🟩 | [Excession-Labs/security-headers-action](https://github.com/Excession-Labs/security-headers-action) |
 | `2026-11-28T20:27:44Z` (1 months ago) | 🟩 | [rfc-st/humble](https://github.com/rfc-st/humble) |
 | `2026-12-02T15:11:48Z` (0 months ago) | 🟩 | [helmetjs/helmet](https://github.com/helmetjs/helmet) |
-| `2026-12-02T20:36:11Z` (0 months ago) | 🟩 | [github/secure_headers](https://github.com/github/secure_headers) |
-| `2026-12-03T10:36:10Z` (0 months ago) | 🟩 | [mdn/mdn-http-observatory](https://github.com/mdn/mdn-http-observatory) |
+| `2026-12-03T16:40:21Z` (0 months ago) | 🟩 | [GaProgMan/OwaspHeaders.Core](https://github.com/GaProgMan/OwaspHeaders.Core) |
+| `2026-12-03T20:11:14Z` (0 months ago) | 🟩 | [github/secure_headers](https://github.com/github/secure_headers) |
+| `2026-12-04T10:37:48Z` (0 months ago) | 🟩 | [mdn/mdn-http-observatory](https://github.com/mdn/mdn-http-observatory) |
 
