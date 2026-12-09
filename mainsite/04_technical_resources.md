@@ -42,6 +42,7 @@ permalink: /technical-resources/
 | **Keybrum Security Headers Checker** | Free web tool that scans a site's HTTP response for CSP, HSTS, X-Frame-Options and more, with a grade and the fix for Next.js, Vercel and Netlify. | [🌎](https://keybrum.com/tools/security-headers-checker) |
 | **Squish Security Headers Checker** | Free, no-signup web tool that grades the HTTP security headers that matter, including HSTS and CSP, on whether each one actually does its job. | [🌎](https://squish.co/tools/security-headers/) |
 | **Hiperlink Free Website Check** | Free, no-signup web tool that checks HTTPS and redirects, HSTS, CSP and the other security headers, files that should not be public and visible software versions, with a plain-language result for each check. | [🌎](https://hiperlink.digital/services/website-security/free-check/) |
+| **Ironfang Security Headers Checker** | Ironfang’s free header checker analyses your website’s HTTP response headers to identify missing or misconfigured security protections and help you strengthen your site’s security. | [🌎](https://ironfang.com/tools/security-headers-checker) |
 
 ## Development Libraries
 
