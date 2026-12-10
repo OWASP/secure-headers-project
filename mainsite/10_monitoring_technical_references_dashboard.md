@@ -7,7 +7,7 @@ permalink: /technical-references-dashboard/
 
 # Technical References Dashboard
 
-> 📅 Last verification (UTC): 2026-12-06 00:32:31
+> 📅 Last verification (UTC): 2026-12-10 09:06:44
 
 ## GitHub repositories health status
 
@@ -42,8 +42,8 @@ Project reaching the 🟥 status **are removed**.
 | `2026-11-27T12:01:59Z` (1 months ago) | 🟩 | [drwetter/testssl.sh](https://github.com/drwetter/testssl.sh) |
 | `2026-11-27T16:58:41Z` (1 months ago) | 🟩 | [Excession-Labs/security-headers-action](https://github.com/Excession-Labs/security-headers-action) |
 | `2026-12-03T16:40:21Z` (0 months ago) | 🟩 | [GaProgMan/OwaspHeaders.Core](https://github.com/GaProgMan/OwaspHeaders.Core) |
-| `2026-12-03T20:11:14Z` (0 months ago) | 🟩 | [github/secure_headers](https://github.com/github/secure_headers) |
-| `2026-12-04T16:54:14Z` (0 months ago) | 🟩 | [mdn/mdn-http-observatory](https://github.com/mdn/mdn-http-observatory) |
-| `2026-12-05T19:47:45Z` (0 months ago) | 🟩 | [helmetjs/helmet](https://github.com/helmetjs/helmet) |
-| `2026-12-05T22:02:10Z` (0 months ago) | 🟩 | [rfc-st/humble](https://github.com/rfc-st/humble) |
+| `2026-12-06T20:54:04Z` (0 months ago) | 🟩 | [rfc-st/humble](https://github.com/rfc-st/humble) |
+| `2026-12-09T02:06:30Z` (0 months ago) | 🟩 | [helmetjs/helmet](https://github.com/helmetjs/helmet) |
+| `2026-12-09T10:12:30Z` (0 months ago) | 🟩 | [mdn/mdn-http-observatory](https://github.com/mdn/mdn-http-observatory) |
+| `2026-12-09T18:24:37Z` (0 months ago) | 🟩 | [github/secure_headers](https://github.com/github/secure_headers) |
 
