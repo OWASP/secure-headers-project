@@ -7,7 +7,7 @@ permalink: /technical-references-dashboard/
 
 # Technical References Dashboard
 
-> 📅 Last verification (UTC): 2026-12-20 00:27:37
+> 📅 Last verification (UTC): 2026-12-24 21:57:16
 
 ## GitHub repositories health status
 
@@ -39,11 +39,11 @@ Project reaching the 🟥 status **are removed**.
 | `2026-11-11T09:21:35Z` (1 months ago) | 🟩 | [mozilla/django-csp](https://github.com/mozilla/django-csp) |
 | `2026-11-27T12:01:59Z` (1 months ago) | 🟩 | [drwetter/testssl.sh](https://github.com/drwetter/testssl.sh) |
 | `2026-11-27T16:58:41Z` (1 months ago) | 🟩 | [Excession-Labs/security-headers-action](https://github.com/Excession-Labs/security-headers-action) |
-| `2026-12-03T16:40:21Z` (0 months ago) | 🟩 | [GaProgMan/OwaspHeaders.Core](https://github.com/GaProgMan/OwaspHeaders.Core) |
-| `2026-12-14T18:16:15Z` (0 months ago) | 🟩 | [TypeError/secure](https://github.com/TypeError/secure) |
 | `2026-12-14T22:37:01Z` (0 months ago) | 🟩 | [helmetjs/helmet](https://github.com/helmetjs/helmet) |
-| `2026-12-16T09:49:00Z` (0 months ago) | 🟩 | [spatie/laravel-csp](https://github.com/spatie/laravel-csp) |
 | `2026-12-16T18:42:23Z` (0 months ago) | 🟩 | [github/secure_headers](https://github.com/github/secure_headers) |
-| `2026-12-16T23:32:33Z` (0 months ago) | 🟩 | [mdn/mdn-http-observatory](https://github.com/mdn/mdn-http-observatory) |
-| `2026-12-19T20:07:08Z` (0 months ago) | 🟩 | [rfc-st/humble](https://github.com/rfc-st/humble) |
+| `2026-12-21T13:48:28Z` (0 months ago) | 🟩 | [GaProgMan/OwaspHeaders.Core](https://github.com/GaProgMan/OwaspHeaders.Core) |
+| `2026-12-22T05:14:56Z` (0 months ago) | 🟩 | [TypeError/secure](https://github.com/TypeError/secure) |
+| `2026-12-24T04:42:16Z` (0 months ago) | 🟩 | [mdn/mdn-http-observatory](https://github.com/mdn/mdn-http-observatory) |
+| `2026-12-24T12:41:18Z` (0 months ago) | 🟩 | [spatie/laravel-csp](https://github.com/spatie/laravel-csp) |
+| `2026-12-24T21:20:19Z` (0 months ago) | 🟩 | [rfc-st/humble](https://github.com/rfc-st/humble) |
 
