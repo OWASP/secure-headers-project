@@ -29,6 +29,8 @@ permalink: /technical-resources/
 
 ## Analysis Tools
 
+### Free and open source tools
+
 | Tool | Description | Ref |
 | --- | --- | --- |
 | **hsecscan** | A security scanner for HTTP response headers. | [👩‍💻](https://github.com/riramar/hsecscan) |
@@ -39,6 +41,13 @@ permalink: /technical-resources/
 | **mdn-http-observatory** | Service by Mozilla that checks web sites for security-relevant headers. | [👩‍💻](https://github.com/mdn/mdn-http-observatory) |
 | **shcheck** | A basic tool to check security headers of a website. | [👩‍💻](https://github.com/santoru/shcheck) |
 | **security-headers-action** | GitHub Action that grades the HTTP security headers (HSTS, CSP, framing, nosniff, cookies) of URLs in CI. No dependencies, no external API. | [👩‍💻](https://github.com/Excession-Labs/security-headers-action) |
+
+### Commercial or closed source tools
+
+> 📍 **Disclaimer:** The tools listed below are provided for informational purposes only, to centralize relevant resources. Their inclusion does not imply any endorsement or recommendation by OSHP.
+
+| Tool | Description | Ref |
+| --- | --- | --- |
 | **Keybrum Security Headers Checker** | Free web tool that scans a site's HTTP response for CSP, HSTS, X-Frame-Options and more, with a grade and the fix for Next.js, Vercel and Netlify. | [🌎](https://keybrum.com/tools/security-headers-checker) |
 | **Squish Security Headers Checker** | Free, no-signup web tool that grades the HTTP security headers that matter, including HSTS and CSP, on whether each one actually does its job. | [🌎](https://squish.co/tools/security-headers/) |
 | **Hiperlink Free Website Check** | Free, no-signup web tool that checks HTTPS and redirects, HSTS, CSP and the other security headers, files that should not be public and visible software versions, with a plain-language result for each check. | [🌎](https://hiperlink.digital/services/website-security/free-check/) |
