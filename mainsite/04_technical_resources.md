@@ -45,6 +45,7 @@ permalink: /technical-resources/
 | **Ironfang Security Headers Checker** | Ironfang’s free header checker analyses your website’s HTTP response headers to identify missing or misconfigured security protections and help you strengthen your site’s security. | [🌎](https://ironfang.com/tools/security-headers-checker) |
 | **Goose Tools Site Check** | Free, no-signup web tool that checks HSTS, X-Content-Type-Options, X-Frame-Options and Referrer-Policy, plus secret keys in the page's JavaScript, with the fix for the site's server or host. Also runs as an npm CLI and MCP server. | [🌎](https://goosetools.app/check/) |
 | **alexi.sh HTTP Security Headers Checker** | Free web tool that grades the security headers of any public URL (HSTS, CSP, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy) from A+ to F, with ready-to-paste Nginx and Apache directives for each missing header. | [🌎](https://alexi.sh/tools/http-security-headers) |
+| **Automatic QA Website Security Grade** | Free, no-signup web tool that checks a homepage for seven security headers, points out weak values and compares the result with 4,326 top sites in 50 countries. | [🌎](https://automatic-qa.arclay.tn/tools/website-security-grade) |
 
 ## Development Libraries
 
