@@ -55,6 +55,7 @@ permalink: /technical-resources/
 | **Goose Tools Site Check** | Free, no-signup web tool that checks HSTS, X-Content-Type-Options, X-Frame-Options and Referrer-Policy, plus secret keys in the page's JavaScript, with the fix for the site's server or host. Also runs as an npm CLI and MCP server. | [🌎](https://goosetools.app/check/) |
 | **alexi.sh HTTP Security Headers Checker** | Free web tool that grades the security headers of any public URL (HSTS, CSP, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy) from A+ to F, with ready-to-paste Nginx and Apache directives for each missing header. | [🌎](https://alexi.sh/tools/http-security-headers) |
 | **Automatic QA Website Security Grade** | Free, no-signup web tool that checks a homepage for seven security headers, points out weak values and compares the result with 4,326 top sites in 50 countries. | [🌎](https://automatic-qa.arclay.tn/tools/website-security-grade) |
+| **WP119 External Scan** | Free web tool that reports missing security headers alongside seven visitor views, browser-rendered behavior, suspicious redirects and protection-list checks. No signup or plugin required. | [🌎](https://wp119.com/en/check) |
 
 ## Development Libraries
 
