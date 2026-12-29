@@ -43,7 +43,10 @@ The following section proposes a configuration for the [actively supported and w
 
 🚩 Regarding the header `Integrity-Policy`, it was not added to the list of headers to add as it requires that all the *scripts* and/or *styles* of the application specify the [Subresource Integrity](https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Subresource_Integrity) information. Therefore, adding this header will break the correct execution in the browser if the mentioned condition is not fulfilled.
 
-🔬 For the header `Permissions-Policy`, as it is currently only supported by [Chromium based browsers](https://caniuse.com/permissions-policy), the proposed value was generated with this [site](https://www.permissionspolicy.com/) and tested against the version `140.0.7292.0` of [Chromium](https://chromium.woolyss.com/download/en/) to only specify supported features.
+🚩 Regarding the header `Permissions-Policy`:
+
+* Additional information regarding the support of [directives](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Permissions-Policy#directives) can be found [here](11_permissions_policy_directives_analyze_dashboard.md).
+* The configuration proposed is the one specifying [all directives](11_permissions_policy_directives_analyze_dashboard.md#all-directives-whatever-the-support) whatever the support in order to **deny known capabilities by default**. Indeed, browsers skip unrecognized directives in a valid policy.
 
 💡 Content of the table below is also provided, as JSON, via this [file](https://github.com/OWASP/secure-headers-project/blob/master/ci/headers_add.json) (automatically updated).
 
