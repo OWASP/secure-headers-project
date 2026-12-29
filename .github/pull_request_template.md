@@ -10,13 +10,6 @@
 > [!CAUTION]
 > Following [multiple PRs](https://github.com/OWASP/secure-headers-project/pulls?q=is%3Apr+in%3Atitle+%22Tools%22) proposing proprietary or closed-source software for HTTP header validation, the OSHP project team decided **to accept only free and open-source software** in order to remain consistent with the project's philosophy.
 
-## Tool category
-
-Select **one**:
-
-- [ ] Free and open-source software (FOSS).
-- [ ] Commercial or closed-source software.
-
 ## Tool details
 
 **A) Is this tool based on or built upon existing free and open-source tools?**
