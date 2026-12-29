@@ -1,22 +1,22 @@
 {
-  "last_verification_date_utc": "2026-12-28 10:20:01",
-  "data": [
+  "last_verification_date_utc": "2026-12-29 09:07:42",
+  "analysis_data": [
     {
       "name": "accelerometer",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "accelerometer",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "accelerometer",
@@ -31,11 +31,11 @@
       "name": "all-screens-capture",
       "support_level": "experimental",
       "browsers_support": {
-        "Chromium 156.0.8078.4": false,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": false,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "all-screens-capture",
@@ -55,7 +55,7 @@
             }
           ]
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "all-screens-capture",
@@ -70,11 +70,11 @@
       "name": "ambient-light-sensor",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": false,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": false,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "ambient-light-sensor",
@@ -94,7 +94,7 @@
             }
           ]
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "ambient-light-sensor",
@@ -109,18 +109,18 @@
       "name": "aria-notify",
       "support_level": "experimental",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": true
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": true
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "aria-notify",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "aria-notify",
@@ -135,11 +135,11 @@
       "name": "attribution-reporting",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": false,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": false,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "attribution-reporting",
@@ -159,7 +159,7 @@
             }
           ]
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "attribution-reporting",
@@ -174,11 +174,11 @@
       "name": "autofill",
       "support_level": "proposed",
       "browsers_support": {
-        "Chromium 156.0.8078.4": false,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": false,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "autofill",
@@ -198,7 +198,7 @@
             }
           ]
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "autofill",
@@ -213,22 +213,22 @@
       "name": "autoplay",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": true
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "autoplay",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "autoplay",
-          "supported": false,
+          "supported": true,
           "unsupported_findings": []
         }
       },
@@ -239,11 +239,11 @@
       "name": "battery",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": false,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": false,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "battery",
@@ -263,7 +263,7 @@
             }
           ]
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "battery",
@@ -278,18 +278,18 @@
       "name": "bluetooth",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "bluetooth",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "bluetooth",
@@ -304,18 +304,18 @@
       "name": "browsing-topics",
       "support_level": "experimental",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "browsing-topics",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "browsing-topics",
@@ -330,18 +330,18 @@
       "name": "camera",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": true
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": true
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "camera",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "camera",
@@ -356,18 +356,18 @@
       "name": "captured-surface-control",
       "support_level": "experimental",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "captured-surface-control",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "captured-surface-control",
@@ -382,18 +382,18 @@
       "name": "ch-device-memory",
       "support_level": "",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "ch-device-memory",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "ch-device-memory",
@@ -408,18 +408,18 @@
       "name": "ch-downlink",
       "support_level": "",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "ch-downlink",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "ch-downlink",
@@ -434,18 +434,18 @@
       "name": "ch-dpr",
       "support_level": "",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "ch-dpr",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "ch-dpr",
@@ -460,18 +460,18 @@
       "name": "ch-ect",
       "support_level": "",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "ch-ect",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "ch-ect",
@@ -486,18 +486,18 @@
       "name": "ch-prefers-color-scheme",
       "support_level": "",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "ch-prefers-color-scheme",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "ch-prefers-color-scheme",
@@ -512,18 +512,18 @@
       "name": "ch-prefers-reduced-motion",
       "support_level": "",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "ch-prefers-reduced-motion",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "ch-prefers-reduced-motion",
@@ -538,18 +538,18 @@
       "name": "ch-prefers-reduced-transparency",
       "support_level": "",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "ch-prefers-reduced-transparency",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "ch-prefers-reduced-transparency",
@@ -564,18 +564,18 @@
       "name": "ch-rtt",
       "support_level": "",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "ch-rtt",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "ch-rtt",
@@ -590,18 +590,18 @@
       "name": "ch-save-data",
       "support_level": "",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "ch-save-data",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "ch-save-data",
@@ -616,18 +616,18 @@
       "name": "ch-ua",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "ch-ua",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "ch-ua",
@@ -642,18 +642,18 @@
       "name": "ch-ua-arch",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "ch-ua-arch",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "ch-ua-arch",
@@ -668,18 +668,18 @@
       "name": "ch-ua-bitness",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "ch-ua-bitness",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "ch-ua-bitness",
@@ -694,18 +694,18 @@
       "name": "ch-ua-form-factors",
       "support_level": "",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "ch-ua-form-factors",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "ch-ua-form-factors",
@@ -720,18 +720,18 @@
       "name": "ch-ua-full-version",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "ch-ua-full-version",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "ch-ua-full-version",
@@ -746,18 +746,18 @@
       "name": "ch-ua-full-version-list",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "ch-ua-full-version-list",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "ch-ua-full-version-list",
@@ -772,18 +772,18 @@
       "name": "ch-ua-high-entropy-values",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "ch-ua-high-entropy-values",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "ch-ua-high-entropy-values",
@@ -798,18 +798,18 @@
       "name": "ch-ua-mobile",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "ch-ua-mobile",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "ch-ua-mobile",
@@ -824,18 +824,18 @@
       "name": "ch-ua-model",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "ch-ua-model",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "ch-ua-model",
@@ -850,18 +850,18 @@
       "name": "ch-ua-platform",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "ch-ua-platform",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "ch-ua-platform",
@@ -876,18 +876,18 @@
       "name": "ch-ua-platform-version",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "ch-ua-platform-version",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "ch-ua-platform-version",
@@ -902,18 +902,18 @@
       "name": "ch-ua-wow64",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "ch-ua-wow64",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "ch-ua-wow64",
@@ -928,18 +928,18 @@
       "name": "ch-viewport-height",
       "support_level": "",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "ch-viewport-height",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "ch-viewport-height",
@@ -954,18 +954,18 @@
       "name": "ch-viewport-width",
       "support_level": "",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "ch-viewport-width",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "ch-viewport-width",
@@ -980,18 +980,18 @@
       "name": "ch-width",
       "support_level": "",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "ch-width",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "ch-width",
@@ -1006,18 +1006,18 @@
       "name": "clipboard-read",
       "support_level": "proposed",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "clipboard-read",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "clipboard-read",
@@ -1032,18 +1032,18 @@
       "name": "clipboard-write",
       "support_level": "proposed",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "clipboard-write",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "clipboard-write",
@@ -1058,18 +1058,18 @@
       "name": "compute-pressure",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "compute-pressure",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "compute-pressure",
@@ -1084,11 +1084,11 @@
       "name": "controlled-frame",
       "support_level": "",
       "browsers_support": {
-        "Chromium 156.0.8078.4": false,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": false,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "controlled-frame",
@@ -1108,7 +1108,7 @@
             }
           ]
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "controlled-frame",
@@ -1123,18 +1123,18 @@
       "name": "cross-origin-isolated",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "cross-origin-isolated",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "cross-origin-isolated",
@@ -1149,11 +1149,11 @@
       "name": "cross-origin-storage",
       "support_level": "",
       "browsers_support": {
-        "Chromium 156.0.8078.4": false,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": false,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "cross-origin-storage",
@@ -1173,7 +1173,7 @@
             }
           ]
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "cross-origin-storage",
@@ -1188,18 +1188,18 @@
       "name": "deferred-fetch",
       "support_level": "proposed",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "deferred-fetch",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "deferred-fetch",
@@ -1214,18 +1214,18 @@
       "name": "deferred-fetch-minimal",
       "support_level": "experimental",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "deferred-fetch-minimal",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "deferred-fetch-minimal",
@@ -1240,11 +1240,11 @@
       "name": "device-attributes",
       "support_level": "",
       "browsers_support": {
-        "Chromium 156.0.8078.4": false,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": false,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "device-attributes",
@@ -1264,7 +1264,7 @@
             }
           ]
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "device-attributes",
@@ -1279,18 +1279,18 @@
       "name": "digital-credentials-create",
       "support_level": "experimental",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": true
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": true
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "digital-credentials-create",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "digital-credentials-create",
@@ -1305,18 +1305,18 @@
       "name": "digital-credentials-get",
       "support_level": "experimental",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": true
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": true
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "digital-credentials-get",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "digital-credentials-get",
@@ -1331,11 +1331,11 @@
       "name": "direct-sockets",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": false,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": false,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "direct-sockets",
@@ -1355,7 +1355,7 @@
             }
           ]
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "direct-sockets",
@@ -1370,11 +1370,11 @@
       "name": "direct-sockets-multicast",
       "support_level": "",
       "browsers_support": {
-        "Chromium 156.0.8078.4": false,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": false,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "direct-sockets-multicast",
@@ -1394,7 +1394,7 @@
             }
           ]
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "direct-sockets-multicast",
@@ -1409,18 +1409,18 @@
       "name": "display-capture",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": true
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": true
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "display-capture",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "display-capture",
@@ -1435,11 +1435,11 @@
       "name": "document-domain",
       "support_level": "retired",
       "browsers_support": {
-        "Chromium 156.0.8078.4": false,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": false,
+        "firefox_157.0": true
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "document-domain",
@@ -1459,11 +1459,11 @@
             }
           ]
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "document-domain",
-          "supported": false,
+          "supported": true,
           "unsupported_findings": []
         }
       },
@@ -1474,22 +1474,22 @@
       "name": "encrypted-media",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": true
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "encrypted-media",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "encrypted-media",
-          "supported": false,
+          "supported": true,
           "unsupported_findings": []
         }
       },
@@ -1500,11 +1500,11 @@
       "name": "execution-while-not-rendered",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": false,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": false,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "execution-while-not-rendered",
@@ -1524,7 +1524,7 @@
             }
           ]
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "execution-while-not-rendered",
@@ -1539,11 +1539,11 @@
       "name": "execution-while-out-of-viewport",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": false,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": false,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "execution-while-out-of-viewport",
@@ -1563,7 +1563,7 @@
             }
           ]
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "execution-while-out-of-viewport",
@@ -1578,18 +1578,18 @@
       "name": "focus-without-user-activation",
       "support_level": "experimental",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "focus-without-user-activation",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "focus-without-user-activation",
@@ -1601,47 +1601,21 @@
       "source_name": "W3C"
     },
     {
-      "name": "frobulate",
-      "support_level": "",
-      "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
-      },
-      "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
-          "browser_name": "chromium",
-          "browser_version": "156.0.8078.4",
-          "directive": "frobulate",
-          "supported": true,
-          "unsupported_findings": []
-        },
-        "Firefox 157.0": {
-          "browser_name": "firefox",
-          "browser_version": "157.0",
-          "directive": "frobulate",
-          "supported": false,
-          "unsupported_findings": []
-        }
-      },
-      "source": "https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5",
-      "source_name": "Chromium"
-    },
-    {
       "name": "fullscreen",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": true
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": true
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "fullscreen",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "fullscreen",
@@ -1656,18 +1630,18 @@
       "name": "gamepad",
       "support_level": "proposed",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": true
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": true
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "gamepad",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "gamepad",
@@ -1682,18 +1656,18 @@
       "name": "geolocation",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": true
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": true
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "geolocation",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "geolocation",
@@ -1708,18 +1682,18 @@
       "name": "gyroscope",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "gyroscope",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "gyroscope",
@@ -1734,11 +1708,11 @@
       "name": "haptics",
       "support_level": "proposed",
       "browsers_support": {
-        "Chromium 156.0.8078.4": false,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": false,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "haptics",
@@ -1758,7 +1732,7 @@
             }
           ]
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "haptics",
@@ -1773,18 +1747,18 @@
       "name": "hid",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "hid",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "hid",
@@ -1799,18 +1773,18 @@
       "name": "identity-credentials-get",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "identity-credentials-get",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "identity-credentials-get",
@@ -1825,18 +1799,18 @@
       "name": "idle-detection",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "idle-detection",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "idle-detection",
@@ -1851,11 +1825,11 @@
       "name": "join-ad-interest-group",
       "support_level": "experimental",
       "browsers_support": {
-        "Chromium 156.0.8078.4": false,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": false,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "join-ad-interest-group",
@@ -1875,7 +1849,7 @@
             }
           ]
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "join-ad-interest-group",
@@ -1890,18 +1864,18 @@
       "name": "keyboard-map",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "keyboard-map",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "keyboard-map",
@@ -1916,18 +1890,18 @@
       "name": "language-detector",
       "support_level": "proposed",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "language-detector",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "language-detector",
@@ -1942,18 +1916,18 @@
       "name": "language-model",
       "support_level": "proposed",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "language-model",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "language-model",
@@ -1968,18 +1942,18 @@
       "name": "local-fonts",
       "support_level": "experimental",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "local-fonts",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "local-fonts",
@@ -1994,18 +1968,18 @@
       "name": "local-network",
       "support_level": "experimental",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": true
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": true
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "local-network",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "local-network",
@@ -2020,18 +1994,18 @@
       "name": "local-network-access",
       "support_level": "experimental",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "local-network-access",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "local-network-access",
@@ -2046,18 +2020,18 @@
       "name": "loopback-network",
       "support_level": "experimental",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": true
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": true
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "loopback-network",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "loopback-network",
@@ -2072,18 +2046,18 @@
       "name": "magnetometer",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "magnetometer",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "magnetometer",
@@ -2098,11 +2072,11 @@
       "name": "manual-text",
       "support_level": "proposed",
       "browsers_support": {
-        "Chromium 156.0.8078.4": false,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": false,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "manual-text",
@@ -2122,7 +2096,7 @@
             }
           ]
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "manual-text",
@@ -2137,18 +2111,18 @@
       "name": "media-playback-while-not-visible",
       "support_level": "experimental",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "media-playback-while-not-visible",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "media-playback-while-not-visible",
@@ -2163,11 +2137,11 @@
       "name": "mediasession",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": false,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": false,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "mediasession",
@@ -2187,7 +2161,7 @@
             }
           ]
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "mediasession",
@@ -2202,18 +2176,18 @@
       "name": "microphone",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": true
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": true
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "microphone",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "microphone",
@@ -2228,22 +2202,22 @@
       "name": "midi",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": true
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "midi",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "midi",
-          "supported": false,
+          "supported": true,
           "unsupported_findings": []
         }
       },
@@ -2254,11 +2228,11 @@
       "name": "monetization",
       "support_level": "experimental",
       "browsers_support": {
-        "Chromium 156.0.8078.4": false,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": false,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "monetization",
@@ -2278,7 +2252,7 @@
             }
           ]
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "monetization",
@@ -2293,11 +2267,11 @@
       "name": "navigation-override",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": false,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": false,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "navigation-override",
@@ -2317,7 +2291,7 @@
             }
           ]
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "navigation-override",
@@ -2332,18 +2306,18 @@
       "name": "on-device-speech-recognition",
       "support_level": "experimental",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": true
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": true
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "on-device-speech-recognition",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "on-device-speech-recognition",
@@ -2358,18 +2332,18 @@
       "name": "otp-credentials",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "otp-credentials",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "otp-credentials",
@@ -2384,22 +2358,22 @@
       "name": "payment",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": true
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "payment",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "payment",
-          "supported": false,
+          "supported": true,
           "unsupported_findings": []
         }
       },
@@ -2410,18 +2384,18 @@
       "name": "picture-in-picture",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": true
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": true
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "picture-in-picture",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "picture-in-picture",
@@ -2436,18 +2410,18 @@
       "name": "private-state-token-issuance",
       "support_level": "experimental",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "private-state-token-issuance",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "private-state-token-issuance",
@@ -2462,18 +2436,18 @@
       "name": "private-state-token-redemption",
       "support_level": "experimental",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "private-state-token-redemption",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "private-state-token-redemption",
@@ -2488,18 +2462,18 @@
       "name": "publickey-credentials-create",
       "support_level": "experimental",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": true
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": true
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "publickey-credentials-create",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "publickey-credentials-create",
@@ -2514,18 +2488,18 @@
       "name": "publickey-credentials-get",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": true
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": true
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "publickey-credentials-get",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "publickey-credentials-get",
@@ -2540,11 +2514,11 @@
       "name": "publickey-credentials-remote-client-data-json",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": false,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": false,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "publickey-credentials-remote-client-data-json",
@@ -2564,7 +2538,7 @@
             }
           ]
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "publickey-credentials-remote-client-data-json",
@@ -2579,18 +2553,18 @@
       "name": "rewriter",
       "support_level": "proposed",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "rewriter",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "rewriter",
@@ -2605,11 +2579,11 @@
       "name": "run-ad-auction",
       "support_level": "experimental",
       "browsers_support": {
-        "Chromium 156.0.8078.4": false,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": false,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "run-ad-auction",
@@ -2629,7 +2603,7 @@
             }
           ]
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "run-ad-auction",
@@ -2644,18 +2618,18 @@
       "name": "screen-wake-lock",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": true
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": true
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "screen-wake-lock",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "screen-wake-lock",
@@ -2670,11 +2644,11 @@
       "name": "semantic-embedder",
       "support_level": "",
       "browsers_support": {
-        "Chromium 156.0.8078.4": false,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": false,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "semantic-embedder",
@@ -2694,7 +2668,7 @@
             }
           ]
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "semantic-embedder",
@@ -2709,18 +2683,18 @@
       "name": "serial",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": true
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": true
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "serial",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "serial",
@@ -2735,11 +2709,11 @@
       "name": "smart-card",
       "support_level": "experimental",
       "browsers_support": {
-        "Chromium 156.0.8078.4": false,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": false,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "smart-card",
@@ -2759,7 +2733,7 @@
             }
           ]
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "smart-card",
@@ -2774,18 +2748,18 @@
       "name": "speaker-selection",
       "support_level": "proposed",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": true
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": true
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "speaker-selection",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "speaker-selection",
@@ -2800,18 +2774,18 @@
       "name": "storage-access",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": true
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": true
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "storage-access",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "storage-access",
@@ -2826,11 +2800,11 @@
       "name": "sub-apps",
       "support_level": "",
       "browsers_support": {
-        "Chromium 156.0.8078.4": false,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": false,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "sub-apps",
@@ -2850,7 +2824,7 @@
             }
           ]
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "sub-apps",
@@ -2865,18 +2839,18 @@
       "name": "summarizer",
       "support_level": "proposed",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "summarizer",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "summarizer",
@@ -2891,11 +2865,11 @@
       "name": "sync-script",
       "support_level": "experimental",
       "browsers_support": {
-        "Chromium 156.0.8078.4": false,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": false,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "sync-script",
@@ -2915,7 +2889,7 @@
             }
           ]
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "sync-script",
@@ -2930,18 +2904,18 @@
       "name": "sync-xhr",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "sync-xhr",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "sync-xhr",
@@ -2956,11 +2930,11 @@
       "name": "tool-composition",
       "support_level": "",
       "browsers_support": {
-        "Chromium 156.0.8078.4": false,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": false,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "tool-composition",
@@ -2980,7 +2954,7 @@
             }
           ]
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "tool-composition",
@@ -2995,18 +2969,18 @@
       "name": "tools",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "tools",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "tools",
@@ -3021,18 +2995,18 @@
       "name": "translator",
       "support_level": "proposed",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "translator",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "translator",
@@ -3047,11 +3021,11 @@
       "name": "trust-token-redemption",
       "support_level": "experimental",
       "browsers_support": {
-        "Chromium 156.0.8078.4": false,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": false,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "trust-token-redemption",
@@ -3071,7 +3045,7 @@
             }
           ]
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "trust-token-redemption",
@@ -3086,11 +3060,11 @@
       "name": "unbounded-element",
       "support_level": "",
       "browsers_support": {
-        "Chromium 156.0.8078.4": false,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": false,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "unbounded-element",
@@ -3110,7 +3084,7 @@
             }
           ]
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "unbounded-element",
@@ -3125,18 +3099,18 @@
       "name": "unload",
       "support_level": "experimental",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "unload",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "unload",
@@ -3151,18 +3125,18 @@
       "name": "usb",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "usb",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "usb",
@@ -3177,11 +3151,11 @@
       "name": "usb-unrestricted",
       "support_level": "",
       "browsers_support": {
-        "Chromium 156.0.8078.4": false,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": false,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "usb-unrestricted",
@@ -3201,7 +3175,7 @@
             }
           ]
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "usb-unrestricted",
@@ -3216,11 +3190,11 @@
       "name": "vertical-scroll",
       "support_level": "experimental",
       "browsers_support": {
-        "Chromium 156.0.8078.4": false,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": false,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "vertical-scroll",
@@ -3240,7 +3214,7 @@
             }
           ]
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "vertical-scroll",
@@ -3255,18 +3229,18 @@
       "name": "web-app-installation",
       "support_level": "experimental",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "web-app-installation",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "web-app-installation",
@@ -3281,11 +3255,11 @@
       "name": "web-printing",
       "support_level": "",
       "browsers_support": {
-        "Chromium 156.0.8078.4": false,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": false,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "web-printing",
@@ -3305,7 +3279,7 @@
             }
           ]
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "web-printing",
@@ -3320,11 +3294,11 @@
       "name": "web-share",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": false,
-        "Firefox 157.0": true
+        "chromium_156.0.8078.4": false,
+        "firefox_157.0": true
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "web-share",
@@ -3344,7 +3318,7 @@
             }
           ]
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "web-share",
@@ -3359,11 +3333,11 @@
       "name": "webnn",
       "support_level": "",
       "browsers_support": {
-        "Chromium 156.0.8078.4": false,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": false,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "webnn",
@@ -3383,7 +3357,7 @@
             }
           ]
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "webnn",
@@ -3395,60 +3369,21 @@
       "source_name": "Chromium"
     },
     {
-      "name": "wildcards",
-      "support_level": "experimental",
-      "browsers_support": {
-        "Chromium 156.0.8078.4": false,
-        "Firefox 157.0": false
-      },
-      "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
-          "browser_name": "chromium",
-          "browser_version": "156.0.8078.4",
-          "directive": "wildcards",
-          "supported": false,
-          "unsupported_findings": [
-            {
-              "source": "playwright.console",
-              "level": "warning",
-              "text": "Error with Permissions-Policy header: Unrecognized feature: 'wildcards'.",
-              "location": {
-                "url": "",
-                "line": 0,
-                "column": 0,
-                "lineNumber": 0,
-                "columnNumber": 0
-              }
-            }
-          ]
-        },
-        "Firefox 157.0": {
-          "browser_name": "firefox",
-          "browser_version": "157.0",
-          "directive": "wildcards",
-          "supported": false,
-          "unsupported_findings": []
-        }
-      },
-      "source": "https://raw.githubusercontent.com/mdn/browser-compat-data/refs/heads/main/http/headers/Permissions-Policy.json",
-      "source_name": "MDN"
-    },
-    {
       "name": "window-management",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "window-management",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "window-management",
@@ -3463,11 +3398,11 @@
       "name": "window-placement",
       "support_level": "retired",
       "browsers_support": {
-        "Chromium 156.0.8078.4": false,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": false,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "window-placement",
@@ -3487,7 +3422,7 @@
             }
           ]
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "window-placement",
@@ -3502,18 +3437,18 @@
       "name": "writer",
       "support_level": "proposed",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": false
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "writer",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "writer",
@@ -3528,27 +3463,33 @@
       "name": "xr-spatial-tracking",
       "support_level": "standardized",
       "browsers_support": {
-        "Chromium 156.0.8078.4": true,
-        "Firefox 157.0": false
+        "chromium_156.0.8078.4": true,
+        "firefox_157.0": true
       },
       "browsers_test_results": {
-        "Chromium 156.0.8078.4": {
+        "chromium_156.0.8078.4": {
           "browser_name": "chromium",
           "browser_version": "156.0.8078.4",
           "directive": "xr-spatial-tracking",
           "supported": true,
           "unsupported_findings": []
         },
-        "Firefox 157.0": {
+        "firefox_157.0": {
           "browser_name": "firefox",
           "browser_version": "157.0",
           "directive": "xr-spatial-tracking",
-          "supported": false,
+          "supported": true,
           "unsupported_findings": []
         }
       },
       "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
       "source_name": "W3C"
     }
-  ]
+  ],
+  "permissions_policy_header_values": {
+    "directives_supported_by_all_tested_browsers": "aria-notify=(), autoplay=(), camera=(), digital-credentials-create=(), digital-credentials-get=(), display-capture=(), encrypted-media=(), fullscreen=(), gamepad=(), geolocation=(), local-network=(), loopback-network=(), microphone=(), midi=(), on-device-speech-recognition=(), payment=(), picture-in-picture=(), publickey-credentials-create=(), publickey-credentials-get=(), screen-wake-lock=(), serial=(), speaker-selection=(), storage-access=(), xr-spatial-tracking=()",
+    "all_directives_whatever_the_support": "accelerometer=(), all-screens-capture=(), ambient-light-sensor=(), aria-notify=(), attribution-reporting=(), autofill=(), autoplay=(), battery=(), bluetooth=(), browsing-topics=(), camera=(), captured-surface-control=(), ch-device-memory=(), ch-downlink=(), ch-dpr=(), ch-ect=(), ch-prefers-color-scheme=(), ch-prefers-reduced-motion=(), ch-prefers-reduced-transparency=(), ch-rtt=(), ch-save-data=(), ch-ua=(), ch-ua-arch=(), ch-ua-bitness=(), ch-ua-form-factors=(), ch-ua-full-version=(), ch-ua-full-version-list=(), ch-ua-high-entropy-values=(), ch-ua-mobile=(), ch-ua-model=(), ch-ua-platform=(), ch-ua-platform-version=(), ch-ua-wow64=(), ch-viewport-height=(), ch-viewport-width=(), ch-width=(), clipboard-read=(), clipboard-write=(), compute-pressure=(), controlled-frame=(), cross-origin-isolated=(), cross-origin-storage=(), deferred-fetch=(), deferred-fetch-minimal=(), device-attributes=(), digital-credentials-create=(), digital-credentials-get=(), direct-sockets=(), direct-sockets-multicast=(), display-capture=(), document-domain=(), encrypted-media=(), execution-while-not-rendered=(), execution-while-out-of-viewport=(), focus-without-user-activation=(), fullscreen=(), gamepad=(), geolocation=(), gyroscope=(), haptics=(), hid=(), identity-credentials-get=(), idle-detection=(), join-ad-interest-group=(), keyboard-map=(), language-detector=(), language-model=(), local-fonts=(), local-network=(), local-network-access=(), loopback-network=(), magnetometer=(), manual-text=(), media-playback-while-not-visible=(), mediasession=(), microphone=(), midi=(), monetization=(), navigation-override=(), on-device-speech-recognition=(), otp-credentials=(), payment=(), picture-in-picture=(), private-state-token-issuance=(), private-state-token-redemption=(), publickey-credentials-create=(), publickey-credentials-get=(), publickey-credentials-remote-client-data-json=(), rewriter=(), run-ad-auction=(), screen-wake-lock=(), semantic-embedder=(), serial=(), smart-card=(), speaker-selection=(), storage-access=(), sub-apps=(), summarizer=(), sync-script=(), sync-xhr=(), tool-composition=(), tools=(), translator=(), trust-token-redemption=(), unbounded-element=(), unload=(), usb=(), usb-unrestricted=(), vertical-scroll=(), web-app-installation=(), web-printing=(), web-share=(), webnn=(), window-management=(), window-placement=(), writer=(), xr-spatial-tracking=()",
+    "chromium_directives_supported_only": "accelerometer=(), aria-notify=(), autoplay=(), bluetooth=(), browsing-topics=(), camera=(), captured-surface-control=(), ch-device-memory=(), ch-downlink=(), ch-dpr=(), ch-ect=(), ch-prefers-color-scheme=(), ch-prefers-reduced-motion=(), ch-prefers-reduced-transparency=(), ch-rtt=(), ch-save-data=(), ch-ua=(), ch-ua-arch=(), ch-ua-bitness=(), ch-ua-form-factors=(), ch-ua-full-version=(), ch-ua-full-version-list=(), ch-ua-high-entropy-values=(), ch-ua-mobile=(), ch-ua-model=(), ch-ua-platform=(), ch-ua-platform-version=(), ch-ua-wow64=(), ch-viewport-height=(), ch-viewport-width=(), ch-width=(), clipboard-read=(), clipboard-write=(), compute-pressure=(), cross-origin-isolated=(), deferred-fetch=(), deferred-fetch-minimal=(), digital-credentials-create=(), digital-credentials-get=(), display-capture=(), encrypted-media=(), focus-without-user-activation=(), fullscreen=(), gamepad=(), geolocation=(), gyroscope=(), hid=(), identity-credentials-get=(), idle-detection=(), keyboard-map=(), language-detector=(), language-model=(), local-fonts=(), local-network=(), local-network-access=(), loopback-network=(), magnetometer=(), media-playback-while-not-visible=(), microphone=(), midi=(), on-device-speech-recognition=(), otp-credentials=(), payment=(), picture-in-picture=(), private-state-token-issuance=(), private-state-token-redemption=(), publickey-credentials-create=(), publickey-credentials-get=(), rewriter=(), screen-wake-lock=(), serial=(), speaker-selection=(), storage-access=(), summarizer=(), sync-xhr=(), tools=(), translator=(), unload=(), usb=(), web-app-installation=(), window-management=(), writer=(), xr-spatial-tracking=()",
+    "firefox_directives_supported_only": "aria-notify=(), autoplay=(), camera=(), digital-credentials-create=(), digital-credentials-get=(), display-capture=(), document-domain=(), encrypted-media=(), fullscreen=(), gamepad=(), geolocation=(), local-network=(), loopback-network=(), microphone=(), midi=(), on-device-speech-recognition=(), payment=(), picture-in-picture=(), publickey-credentials-create=(), publickey-credentials-get=(), screen-wake-lock=(), serial=(), speaker-selection=(), storage-access=(), web-share=(), xr-spatial-tracking=()"
+  }
 }

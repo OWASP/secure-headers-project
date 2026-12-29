@@ -19,39 +19,21 @@ from playwright.sync_api import sync_playwright
 ########################################
 # Constants
 ########################################
+DIRECTIVES_TO_SKIP_BECAUSE_ARE_INVALID_NAMES = ["frobulate", "wildcards"]
+DENY_ALLOW_LISTS_EXPRESSION = "()"
 EXECUTION_DATETIME_UTC = datetime.now(UTC).strftime("%Y-%m-%d %H:%M:%S")
 DEFAULT_ENCODING = "utf-8"
 TEST_HTML_CONTENT = b"<!DOCTYPE html><html><head><link rel='icon' href='data:,'></head><body></body></html>"
 TEST_BROWSERS = ["chromium", "firefox"]
 HTTP_REQUEST_TIMEOUT_IN_SECONDS = 20
-FIREFOX_USER_PREFS = {"dom.security.featurePolicy.webidl.enabled": True}
+# See https://github.com/mozilla-firefox/firefox/blob/fdd757a2e09c9471cddf383e64e631e4ce178499/modules/libpref/init/StaticPrefList.yaml#L4942-L4957
+FIREFOX_USER_PREFS = {"dom.security.featurePolicy.webidl.enabled": True, "dom.security.featurePolicy.header.enabled": True, "dom.security.featurePolicy.experimental.enabled": True}
 UNSUPPORTED_PATTERNS = (
     re.compile(r"unrecognized feature", re.IGNORECASE),
     re.compile(r"unknown feature", re.IGNORECASE),
     re.compile(r"permissions-policy.*(parse|invalid|unrecognized|unsupported)", re.IGNORECASE),
 )
 ANALYSIS_DATA_FILE = "analyze-data.json"
-ANALYSIS_REPORT_FILE = "analyze-report.md"
-ANALYSIS_REPORT_TEMPLATE = f"""
-# Permissions-Policy directives analysis
-
-> 📅 Last verification (UTC): {EXECUTION_DATETIME_UTC}
-
-## Values supported by all browsers tested
-
-`%s`
-
-## Support level
-
-> 📍 Chromium results apply to Chrome, Edge, Opera and other [Chromium-based browsers](https://browserdevelopers.com/blog/chromium-based-browsers).
-
-ℹ️ **Support icon legends:**
-
-* ✅ Directive supported by the browser in the version tested.
-* ❌ Directive not supported by the browser in the version tested.
-
-%s
-"""
 
 ########################################
 # Utilities classes for data carrying
@@ -191,7 +173,7 @@ def make_permissions_policy_handler():
             self.send_header("Content-Type", "text/html; charset=utf-8")
             self.send_header("Content-Length", str(len(TEST_HTML_CONTENT)))
             if directive is not None and len(directive) > 0:
-                self.send_header("Permissions-Policy", f"{directive[0]}=()")
+                self.send_header("Permissions-Policy", f"{directive[0]}={DENY_ALLOW_LISTS_EXPRESSION}")
             self.end_headers()
             self.wfile.write(TEST_HTML_CONTENT)
 
@@ -278,9 +260,9 @@ if __name__ == "__main__":
     results = []
     print("[+] Extract directives from sources.")
     # Extract all directive names using the order of sources that provide the most detailed information about the support
-    # Ensure that all directive have a name
+    # Ensure that all directive have a name and they are valid directives
     directives = extract_directives_collection_from_source_w3c() | extract_directives_collection_from_source_mdn() | extract_directives_collection_from_source_chromium()
-    directives = {d for d in directives if d.key}
+    directives = {d for d in directives if d.key and d.key not in DIRECTIVES_TO_SKIP_BECAUSE_ARE_INVALID_NAMES}
     print(f"{len(directives)} directives extracted.")
     # Start the local web server to test directives
     server, base_url = start_local_server()
@@ -292,44 +274,33 @@ if __name__ == "__main__":
         with sync_playwright() as p:
             for browser_name in TEST_BROWSERS:
                 for directive in directives:
-                    if len(directive.key) > 0:
-                        url = test_url_template % quote(directive.key, safe='')
-                        test_result = test_directive(p, browser_name, url, directive.key)
-                        browser_identifier = (f"{test_result["browser_name"]} {test_result["browser_version"]}").capitalize()
-                        directive.browsers_support[browser_identifier] = test_result["supported"]
-                        directive.browsers_test_results[browser_identifier] = test_result
-    except Exception as e:
-        print(f"Error => {e!s}")
+                    url = test_url_template % quote(directive.key, safe='')
+                    test_result = test_directive(p, browser_name, url, directive.key)
+                    browser_identifier = f"{test_result["browser_name"]}_{test_result["browser_version"]}"
+                    directive.browsers_support[browser_identifier] = test_result["supported"]
+                    directive.browsers_test_results[browser_identifier] = test_result
     finally:
         server.shutdown()
         server.server_close()
-    print("Done.")
+        print("[+] Local test web server stopped.")
     print("[+] Save analysis data...")
     ordered_directives = sorted(directives, key=lambda d: d.key)
-    analysis_data = {"last_verification_date_utc": EXECUTION_DATETIME_UTC, "data": [asdict(d) for d in ordered_directives]}
-    with open(ANALYSIS_DATA_FILE, "w", encoding=DEFAULT_ENCODING) as f:
-        json.dump(analysis_data, f, indent=2)
-    print(f"Saved to file '{ANALYSIS_DATA_FILE}'.")
-    print("[+] Generate analysis report...")
-    # Generate the value for the header using directives supported by all browsers
-    header_directives = []
+    global_analysis_data = {"last_verification_date_utc": EXECUTION_DATETIME_UTC, "analysis_data": [asdict(d) for d in ordered_directives], "permissions_policy_header_values": {}}
+    # Generate the different value for the header "Permissions-Policy" using directives supports
+    header_values = {"directives_supported_by_all_tested_browsers": [], "all_directives_whatever_the_support": []}
     for directive in ordered_directives:
+        directive_expr = f"{directive.key}={DENY_ALLOW_LISTS_EXPRESSION}"
+        header_values["all_directives_whatever_the_support"].append(directive_expr)
         if directive.is_supported_by_all_browsers:
-            header_directives.append(f"{directive.key}=()")
-    header_instruction = f"Permissions-Policy: {", ".join(header_directives)}"
-    # Generate the support level table
-    browser_identifiers = list(ordered_directives[0].browsers_support.keys())
-    table_md_content = "|Directive name|Support level|Source|" + "|".join(browser_identifiers) + "|\n"
-    table_md_content += "| --- | --- | --- | --- |--- |\n"
-    for directive in ordered_directives:
-        row_content = f"|`{directive.key}`|{directive.support_level}|{directive.source_name}|"
-        for browser_identifier in browser_identifiers:
-            is_supported = directive.browsers_support[browser_identifier]
-            row_content += "✅" if is_supported else "❌"
-            row_content += "|"
-        row_content += "\n"
-        table_md_content += row_content
-    report_content = ANALYSIS_REPORT_TEMPLATE % (header_instruction, table_md_content)
-    with open(ANALYSIS_REPORT_FILE, "w", encoding=DEFAULT_ENCODING) as f:
-        f.write(report_content)
-    print(f"Saved to file '{ANALYSIS_REPORT_FILE}'.")
+            header_values["directives_supported_by_all_tested_browsers"].append(directive_expr)
+        for browser_identifier, is_directive_supported in directive.browsers_support.items():
+            if is_directive_supported:
+                # Keep only the browser name for the dict of header values
+                browser_name = browser_identifier.split("_")[0]
+                new_browser_identifier = f"{browser_name}_directives_supported_only"
+                header_values.setdefault(new_browser_identifier, []).append(directive_expr)
+    for header_value_identifier, header_value_directives in header_values.items():
+        global_analysis_data["permissions_policy_header_values"][header_value_identifier] = ", ".join(header_value_directives)
+    with open(ANALYSIS_DATA_FILE, "w", encoding=DEFAULT_ENCODING) as f:
+        json.dump(global_analysis_data, f, indent=2)
+    print(f"Saved to file '{ANALYSIS_DATA_FILE}'.")

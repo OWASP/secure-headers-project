@@ -12,25 +12,22 @@
 
 ## Support information
 
-* 🔬 The file [analyze-report.md](analyze-report.md) contains the support information.
-* 📦 The file [analyze-data.json](analyze-data.json) contains the test results of the last run.
+📦 The file [analyze-data.json](analyze-data.json) contains the test results of the last run. This file is used by the **mainsite** to generate the report.
 
 ## Run the analyze
 
 > 📍 Ensure to install the dependencies listed in file [requirements.txt](requirements.txt) and run the command `playwright install --with-deps chromium firefox` one time prior to run the script.
 
-The script [analyzer.py](analyzer.py) perform the analyse and generate the `analyze-data.(md|json)` file mentioned above:
+The script [analyzer.py](analyzer.py) perform the analyse and generate the `analyze-data.json` file mentioned above:
 
 ```bash
 $ python analyzer.py
 [+] Extract directives from sources.
-119 directives extracted.
+117 directives extracted.
 [+] Local test web server started.
 [+] Test directives against browsers chromium/firefox...
 ...
 Done.
 [+] Save analysis data...
 Saved to file 'analyze-data.json'.
-[+] Generate analysis report...
-Saved to file 'analyze-report.md'.
 ```
