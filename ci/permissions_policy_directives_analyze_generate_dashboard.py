@@ -10,7 +10,7 @@ from common import DEFAULT_ENCODING
 PERMISSIONS_POLICY_HEADER_NAME = "Permissions-Policy"
 EXECUTION_DATETIME_UTC = datetime.now(UTC).strftime("%Y-%m-%d %H:%M:%S")
 SOURCE_JSON_FILE = "../subprojects/permissions-policy-directives-analyzer/analyze-data.json"
-DASHBOARD_MD_FILE = "../mainsite/11_permissions-policy-directives-analyze-dashboard.md"
+DASHBOARD_MD_FILE = "../mainsite/11_permissions_policy_directives_analyze_dashboard.md"
 DASHBOARD_MD_FILE_TEMPLATE = f"""---
 layout: default
 title: Permissions-Policy Directives Analyze Dashboard
