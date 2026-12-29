@@ -29,4 +29,5 @@ jobs:
       run: |
         cd subprojects/permissions-policy-directives-analyzer
         python analyzer.py
+        jq empty analyze-data.json
 
