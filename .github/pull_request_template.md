@@ -1,29 +1,36 @@
 # PR purpose
 
 > [!IMPORTANT]
-> Describe the changes introduced by this PR.
+> Briefly describe the changes introduced by this PR and their purpose.
 
 ...
 
 # Tool proposal
 
-> [!IMPORTANT]
-> If this PR proposes adding a tool for analyzing HTTP response headers, completing this section is mandatory.
+> [!CAUTION]
+> Following [multiple PRs](https://github.com/OWASP/secure-headers-project/pulls?q=is%3Apr+in%3Atitle+%22Tools%22) proposing proprietary or closed-source software for HTTP header validation, the OSHP project team decided **to accept only free and open-source software** in order to remain consistent with the project's philosophy.
 
 ## Tool category
 
-- [ ] Free and open source.
-- [ ] Closed source.
-- [ ] Commercial product.
+Select **one**:
+
+- [ ] Free and open-source software (FOSS).
+- [ ] Commercial or closed-source software.
 
 ## Tool details
 
-> This section applies to closed-source and commercial tools only.
+**A) Is this tool based on or built upon existing free and open-source tools?**
 
-**A) Is the tool based on existing free and open-source tools?**
+If yes, list them and explain how they are used.
 
-If yes, list them.
+...
 
 **B) What features does this tool provide that are not already covered by tools listed in the OSHP resources?**
+
+...
+
+**C) Why should this tool be included in the OSHP resources?**
+
+Explain its added value to the project and its users.
 
 ...
