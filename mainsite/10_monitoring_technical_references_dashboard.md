@@ -9,7 +9,7 @@ permalink: /technical-references-dashboard/
 
 # Technical References Dashboard
 
-> 📅 Last verification (UTC): 2026-12-29 12:59:25
+> 📅 Last verification (UTC): 2026-12-29 13:47:37
 
 ## GitHub repositories health status
 
@@ -48,4 +48,5 @@ Project reaching the 🟥 status **are removed**.
 | `2026-12-24T12:41:18Z` (0 months ago) | 🟩 | [spatie/laravel-csp](https://github.com/spatie/laravel-csp) |
 | `2026-12-26T21:19:48Z` (0 months ago) | 🟩 | [rfc-st/humble](https://github.com/rfc-st/humble) |
 | `2026-12-28T22:23:40Z` (0 months ago) | 🟩 | [mdn/mdn-http-observatory](https://github.com/mdn/mdn-http-observatory) |
+| `2026-12-29T13:47:19Z` (0 months ago) | 🟩 | [OWASP/secure-headers-project/pulls](https://github.com/OWASP/secure-headers-project/pulls) |
 
