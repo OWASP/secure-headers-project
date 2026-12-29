@@ -28,7 +28,7 @@ jobs:
     - name: Generate the datasource
       run: |
         cd subprojects/permissions-policy-directives-analyzer
-        python analyzer.py
+        python analyzer.py "$GITHUB_SHA"
         jq empty analyze-data.json
     - name: Generate the dashboard
       run: |
