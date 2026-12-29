@@ -11,5 +11,5 @@
 * [Statistics](07_statistics.md)
 * [Case Studies](08_case_studies.md)
 * [Logo](09_logo.md)
-* [Monitoring Technical Teferences Dashboard](10_monitoring_technical_references_dashboard.md)
+* [Monitoring Technical References Dashboard](10_monitoring_technical_references_dashboard.md)
 * [Permissions-Policy Directives Analyze Dashboard](11_permissions_policy_directives_analyze_dashboard.md)
