@@ -9,7 +9,7 @@ permalink: /permissions-policy-directives-analyze-dashboard/
 
 # Permissions-Policy Directives Analyze Dashboard
 
-> 📅 Last verification (UTC): 2026-12-29 10:47:54
+> 📅 Last verification (UTC): 2026-12-29 11:08:59
 
 ## Values that can be used depending on the target context
 
