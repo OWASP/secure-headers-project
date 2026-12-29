@@ -18,8 +18,10 @@ import json
 import operator
 import re
 from datetime import datetime, timezone
+from common import DEFAULT_ENCODING
 
 # Constants
+PERMISSIONS_POLICY_DIRECTIVES_ANALYSIS_JSON_DATA_FILE = "../subprojects/permissions-policy-directives-analyzer/analyze-data.json"
 SOURCE_MD_FILE = "../mainsite/03_best_practices.md"
 HEADERS_TO_ADD_JSON_FILE = "headers_add.json"
 HEADERS_TO_REMOVE_JSON_FILE = "headers_remove.json"
@@ -28,6 +30,12 @@ HEADERS_TO_REMOVE_TABLE_EXTRACTION_MARKERS = ("<!-- HEADERS_REMOVE_TABLE_START -
 EXECUTION_DATETIME_UTC = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S")
 LAST_UPDATE_ATTRIBUTE_NAME = "last_update_utc"
 JSON_IDENT = 2
+
+
+def load_permissions_policy_directives_analysis_json_data():
+    with open(PERMISSIONS_POLICY_DIRECTIVES_ANALYSIS_JSON_DATA_FILE, mode="r", encoding=DEFAULT_ENCODING) as f:
+        data = json.load(f)
+    return data
 
 
 def extract_table_md(headers_category="add"):
@@ -46,13 +54,17 @@ def extract_table_md(headers_category="add"):
 
 
 def generate_headers_to_add_json(md_table):
+    permissions_policy_directives_analysis_json_data = load_permissions_policy_directives_analysis_json_data()
     lines = md_table.split("\n")
     headers = []
     for i in range(2, len(lines)):
         header_info = lines[i]
         header_parts = header_info.split("|")
         header_name = header_parts[1].strip(" `*\t\n\r")
-        header_value = header_parts[2].strip(" `*\t\n\r")
+        if header_name == "Permissions-Policy":
+            header_value = permissions_policy_directives_analysis_json_data["permissions_policy_header_values"]["all_directives_whatever_the_support"].strip()
+        else:
+            header_value = header_parts[2].strip(" `*\t\n\r")
         headers.append({"name": header_name, "value": header_value})
     headers.sort(key=operator.itemgetter("name"))
     data = {LAST_UPDATE_ATTRIBUTE_NAME: EXECUTION_DATETIME_UTC, "headers": headers}
