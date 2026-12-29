@@ -48,6 +48,12 @@ nav_order: 2
 * It is automatically deployed on `https://oshp-validator-mock.onrender.com`
 * Technical details about this endpoint are [here](https://github.com/OWASP/secure-headers-project/tree/master/subprojects/validator#tests-suite-mock-service).
 
+## Support level for directives of the Permissions-Policy header
+
+📈 We provide information about the support level for *directives* for the [Permissions-Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Permissions_Policy) HTTP response header:
+
+* They are available through [this subproject](https://github.com/OWASP/secure-headers-project/tree/master/subprojects/permissions-policy-directives-analyzer) and the **[dedicated](11_permissions_policy_directives_analyze_dashboard.md)** section.
+
 ## Security headers reference files
 
 📖 As mentioned in previous sections, we provide the collection of HTTP response security headers to add as well as HTTP response headers to remove, both in table form.

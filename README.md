@@ -29,6 +29,9 @@
 * **Statistics**: Statistics about HTTP response security headers usage mentioned by the OSHP.
   * Called `statistics`.
   * Content is [here](subprojects/statistics/).
+* **Permissions-Policy Directives Analyzer**: Identify directives of the http response header [Permissions-Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Permissions_Policy) supported by differents moderns browsers.
+  * Called  `permissions-policy-directives-analyzer`.
+  * Content is [here](subprojects/permissions-policy-directives-analyzer/).
 
 # Repository structure
 
