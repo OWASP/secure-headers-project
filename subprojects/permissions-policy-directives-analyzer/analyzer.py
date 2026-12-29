@@ -24,7 +24,7 @@ DENY_ALLOW_LISTS_EXPRESSION = "()"
 EXECUTION_DATETIME_UTC = datetime.now(UTC).strftime("%Y-%m-%d %H:%M:%S")
 DEFAULT_ENCODING = "utf-8"
 TEST_HTML_CONTENT = b"<!DOCTYPE html><html><head><link rel='icon' href='data:,'></head><body></body></html>"
-TEST_BROWSERS = ["chromium", "firefox"]
+TEST_BROWSERS = ["firefox", "chromium"]
 HTTP_REQUEST_TIMEOUT_IN_SECONDS = 20
 # See https://github.com/mozilla-firefox/firefox/blob/fdd757a2e09c9471cddf383e64e631e4ce178499/modules/libpref/init/StaticPrefList.yaml#L4942-L4957
 FIREFOX_USER_PREFS = {"dom.security.featurePolicy.webidl.enabled": True, "dom.security.featurePolicy.header.enabled": True, "dom.security.featurePolicy.experimental.enabled": True}
@@ -233,7 +233,7 @@ def test_directive(playwright, browser_name: str, url: str, directive_name: str)
     page.wait_for_timeout(500)
     known_by_engine = None
     if browser_name == "firefox":
-        known_by_engine = page.evaluate("(d) => document.featurePolicy.features().includes(d)", directive_name)
+        known_by_engine = page.evaluate("(d) => { const p = document.permissionsPolicy || document.featurePolicy; return p ? p.features().includes(d) : null; }", directive_name)
     adapter.detach()
     browser.close()
 
