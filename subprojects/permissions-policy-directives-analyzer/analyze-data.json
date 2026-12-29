@@ -1,0 +1,3495 @@
+{
+  "last_verification_date_utc": "2026-12-29 10:42:35",
+  "analysis_data": [
+    {
+      "name": "accelerometer",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "accelerometer",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "accelerometer",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "all-screens-capture",
+      "support_level": "experimental",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": false
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "all-screens-capture",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "all-screens-capture",
+          "supported": false,
+          "unsupported_findings": [
+            {
+              "source": "playwright.console",
+              "level": "warning",
+              "text": "Error with Permissions-Policy header: Unrecognized feature: 'all-screens-capture'.",
+              "location": {
+                "url": "",
+                "line": 0,
+                "column": 0,
+                "lineNumber": 0,
+                "columnNumber": 0
+              }
+            }
+          ]
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "ambient-light-sensor",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": false
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "ambient-light-sensor",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "ambient-light-sensor",
+          "supported": false,
+          "unsupported_findings": [
+            {
+              "source": "playwright.console",
+              "level": "warning",
+              "text": "Error with Permissions-Policy header: Unrecognized feature: 'ambient-light-sensor'.",
+              "location": {
+                "url": "",
+                "line": 0,
+                "column": 0,
+                "lineNumber": 0,
+                "columnNumber": 0
+              }
+            }
+          ]
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "aria-notify",
+      "support_level": "experimental",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "aria-notify",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "aria-notify",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/mdn/browser-compat-data/refs/heads/main/http/headers/Permissions-Policy.json",
+      "source_name": "MDN"
+    },
+    {
+      "name": "attribution-reporting",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": false
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "attribution-reporting",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "attribution-reporting",
+          "supported": false,
+          "unsupported_findings": [
+            {
+              "source": "playwright.console",
+              "level": "warning",
+              "text": "Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'.",
+              "location": {
+                "url": "",
+                "line": 0,
+                "column": 0,
+                "lineNumber": 0,
+                "columnNumber": 0
+              }
+            }
+          ]
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "autofill",
+      "support_level": "proposed",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": false
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "autofill",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "autofill",
+          "supported": false,
+          "unsupported_findings": [
+            {
+              "source": "playwright.console",
+              "level": "warning",
+              "text": "Error with Permissions-Policy header: Unrecognized feature: 'autofill'.",
+              "location": {
+                "url": "",
+                "line": 0,
+                "column": 0,
+                "lineNumber": 0,
+                "columnNumber": 0
+              }
+            }
+          ]
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "autoplay",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "autoplay",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "autoplay",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "battery",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": false
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "battery",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "battery",
+          "supported": false,
+          "unsupported_findings": [
+            {
+              "source": "playwright.console",
+              "level": "warning",
+              "text": "Error with Permissions-Policy header: Unrecognized feature: 'battery'.",
+              "location": {
+                "url": "",
+                "line": 0,
+                "column": 0,
+                "lineNumber": 0,
+                "columnNumber": 0
+              }
+            }
+          ]
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "bluetooth",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": false
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "bluetooth",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "bluetooth",
+          "supported": false,
+          "unsupported_findings": [
+            {
+              "source": "playwright.console",
+              "level": "warning",
+              "text": "Error with Permissions-Policy header: Unrecognized feature: 'bluetooth'.",
+              "location": {
+                "url": "",
+                "line": 0,
+                "column": 0,
+                "lineNumber": 0,
+                "columnNumber": 0
+              }
+            }
+          ]
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "browsing-topics",
+      "support_level": "experimental",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": false
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "browsing-topics",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "browsing-topics",
+          "supported": false,
+          "unsupported_findings": [
+            {
+              "source": "playwright.console",
+              "level": "warning",
+              "text": "Error with Permissions-Policy header: Unrecognized feature: 'browsing-topics'.",
+              "location": {
+                "url": "",
+                "line": 0,
+                "column": 0,
+                "lineNumber": 0,
+                "columnNumber": 0
+              }
+            }
+          ]
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "camera",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "camera",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "camera",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "captured-surface-control",
+      "support_level": "experimental",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "captured-surface-control",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "captured-surface-control",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "ch-device-memory",
+      "support_level": "",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "ch-device-memory",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "ch-device-memory",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5",
+      "source_name": "Chromium"
+    },
+    {
+      "name": "ch-downlink",
+      "support_level": "",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "ch-downlink",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "ch-downlink",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5",
+      "source_name": "Chromium"
+    },
+    {
+      "name": "ch-dpr",
+      "support_level": "",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "ch-dpr",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "ch-dpr",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5",
+      "source_name": "Chromium"
+    },
+    {
+      "name": "ch-ect",
+      "support_level": "",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "ch-ect",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "ch-ect",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5",
+      "source_name": "Chromium"
+    },
+    {
+      "name": "ch-prefers-color-scheme",
+      "support_level": "",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "ch-prefers-color-scheme",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "ch-prefers-color-scheme",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5",
+      "source_name": "Chromium"
+    },
+    {
+      "name": "ch-prefers-reduced-motion",
+      "support_level": "",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "ch-prefers-reduced-motion",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "ch-prefers-reduced-motion",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5",
+      "source_name": "Chromium"
+    },
+    {
+      "name": "ch-prefers-reduced-transparency",
+      "support_level": "",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "ch-prefers-reduced-transparency",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "ch-prefers-reduced-transparency",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5",
+      "source_name": "Chromium"
+    },
+    {
+      "name": "ch-rtt",
+      "support_level": "",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "ch-rtt",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "ch-rtt",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5",
+      "source_name": "Chromium"
+    },
+    {
+      "name": "ch-save-data",
+      "support_level": "",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "ch-save-data",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "ch-save-data",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5",
+      "source_name": "Chromium"
+    },
+    {
+      "name": "ch-ua",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "ch-ua",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "ch-ua",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "ch-ua-arch",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "ch-ua-arch",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "ch-ua-arch",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "ch-ua-bitness",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "ch-ua-bitness",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "ch-ua-bitness",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "ch-ua-form-factors",
+      "support_level": "",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "ch-ua-form-factors",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "ch-ua-form-factors",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5",
+      "source_name": "Chromium"
+    },
+    {
+      "name": "ch-ua-full-version",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "ch-ua-full-version",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "ch-ua-full-version",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "ch-ua-full-version-list",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "ch-ua-full-version-list",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "ch-ua-full-version-list",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "ch-ua-high-entropy-values",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "ch-ua-high-entropy-values",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "ch-ua-high-entropy-values",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "ch-ua-mobile",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "ch-ua-mobile",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "ch-ua-mobile",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "ch-ua-model",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "ch-ua-model",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "ch-ua-model",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "ch-ua-platform",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "ch-ua-platform",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "ch-ua-platform",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "ch-ua-platform-version",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "ch-ua-platform-version",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "ch-ua-platform-version",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "ch-ua-wow64",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "ch-ua-wow64",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "ch-ua-wow64",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "ch-viewport-height",
+      "support_level": "",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "ch-viewport-height",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "ch-viewport-height",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5",
+      "source_name": "Chromium"
+    },
+    {
+      "name": "ch-viewport-width",
+      "support_level": "",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "ch-viewport-width",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "ch-viewport-width",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5",
+      "source_name": "Chromium"
+    },
+    {
+      "name": "ch-width",
+      "support_level": "",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "ch-width",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "ch-width",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5",
+      "source_name": "Chromium"
+    },
+    {
+      "name": "clipboard-read",
+      "support_level": "proposed",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "clipboard-read",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "clipboard-read",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "clipboard-write",
+      "support_level": "proposed",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "clipboard-write",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "clipboard-write",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "compute-pressure",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "compute-pressure",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "compute-pressure",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "controlled-frame",
+      "support_level": "",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": false
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "controlled-frame",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "controlled-frame",
+          "supported": false,
+          "unsupported_findings": [
+            {
+              "source": "playwright.console",
+              "level": "warning",
+              "text": "Error with Permissions-Policy header: Unrecognized feature: 'controlled-frame'.",
+              "location": {
+                "url": "",
+                "line": 0,
+                "column": 0,
+                "lineNumber": 0,
+                "columnNumber": 0
+              }
+            }
+          ]
+        }
+      },
+      "source": "https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5",
+      "source_name": "Chromium"
+    },
+    {
+      "name": "cross-origin-isolated",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "cross-origin-isolated",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "cross-origin-isolated",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "cross-origin-storage",
+      "support_level": "",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": false
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "cross-origin-storage",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "cross-origin-storage",
+          "supported": false,
+          "unsupported_findings": [
+            {
+              "source": "playwright.console",
+              "level": "warning",
+              "text": "Error with Permissions-Policy header: Unrecognized feature: 'cross-origin-storage'.",
+              "location": {
+                "url": "",
+                "line": 0,
+                "column": 0,
+                "lineNumber": 0,
+                "columnNumber": 0
+              }
+            }
+          ]
+        }
+      },
+      "source": "https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5",
+      "source_name": "Chromium"
+    },
+    {
+      "name": "deferred-fetch",
+      "support_level": "proposed",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "deferred-fetch",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "deferred-fetch",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "deferred-fetch-minimal",
+      "support_level": "experimental",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "deferred-fetch-minimal",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "deferred-fetch-minimal",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/mdn/browser-compat-data/refs/heads/main/http/headers/Permissions-Policy.json",
+      "source_name": "MDN"
+    },
+    {
+      "name": "device-attributes",
+      "support_level": "",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": false
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "device-attributes",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "device-attributes",
+          "supported": false,
+          "unsupported_findings": [
+            {
+              "source": "playwright.console",
+              "level": "warning",
+              "text": "Error with Permissions-Policy header: Unrecognized feature: 'device-attributes'.",
+              "location": {
+                "url": "",
+                "line": 0,
+                "column": 0,
+                "lineNumber": 0,
+                "columnNumber": 0
+              }
+            }
+          ]
+        }
+      },
+      "source": "https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5",
+      "source_name": "Chromium"
+    },
+    {
+      "name": "digital-credentials-create",
+      "support_level": "experimental",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "digital-credentials-create",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "digital-credentials-create",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "digital-credentials-get",
+      "support_level": "experimental",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "digital-credentials-get",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "digital-credentials-get",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "direct-sockets",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": false
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "direct-sockets",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "direct-sockets",
+          "supported": false,
+          "unsupported_findings": [
+            {
+              "source": "playwright.console",
+              "level": "warning",
+              "text": "Error with Permissions-Policy header: Unrecognized feature: 'direct-sockets'.",
+              "location": {
+                "url": "",
+                "line": 0,
+                "column": 0,
+                "lineNumber": 0,
+                "columnNumber": 0
+              }
+            }
+          ]
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "direct-sockets-multicast",
+      "support_level": "",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": false
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "direct-sockets-multicast",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "direct-sockets-multicast",
+          "supported": false,
+          "unsupported_findings": [
+            {
+              "source": "playwright.console",
+              "level": "warning",
+              "text": "Error with Permissions-Policy header: Unrecognized feature: 'direct-sockets-multicast'.",
+              "location": {
+                "url": "",
+                "line": 0,
+                "column": 0,
+                "lineNumber": 0,
+                "columnNumber": 0
+              }
+            }
+          ]
+        }
+      },
+      "source": "https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5",
+      "source_name": "Chromium"
+    },
+    {
+      "name": "display-capture",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "display-capture",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "display-capture",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "document-domain",
+      "support_level": "retired",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": false
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "document-domain",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "document-domain",
+          "supported": false,
+          "unsupported_findings": [
+            {
+              "source": "playwright.console",
+              "level": "warning",
+              "text": "Error with Permissions-Policy header: Unrecognized feature: 'document-domain'.",
+              "location": {
+                "url": "",
+                "line": 0,
+                "column": 0,
+                "lineNumber": 0,
+                "columnNumber": 0
+              }
+            }
+          ]
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "encrypted-media",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "encrypted-media",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "encrypted-media",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "execution-while-not-rendered",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": false
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "execution-while-not-rendered",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "execution-while-not-rendered",
+          "supported": false,
+          "unsupported_findings": [
+            {
+              "source": "playwright.console",
+              "level": "warning",
+              "text": "Error with Permissions-Policy header: Unrecognized feature: 'execution-while-not-rendered'.",
+              "location": {
+                "url": "",
+                "line": 0,
+                "column": 0,
+                "lineNumber": 0,
+                "columnNumber": 0
+              }
+            }
+          ]
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "execution-while-out-of-viewport",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": false
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "execution-while-out-of-viewport",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "execution-while-out-of-viewport",
+          "supported": false,
+          "unsupported_findings": [
+            {
+              "source": "playwright.console",
+              "level": "warning",
+              "text": "Error with Permissions-Policy header: Unrecognized feature: 'execution-while-out-of-viewport'.",
+              "location": {
+                "url": "",
+                "line": 0,
+                "column": 0,
+                "lineNumber": 0,
+                "columnNumber": 0
+              }
+            }
+          ]
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "focus-without-user-activation",
+      "support_level": "experimental",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "focus-without-user-activation",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "focus-without-user-activation",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "fullscreen",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "fullscreen",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "fullscreen",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "gamepad",
+      "support_level": "proposed",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "gamepad",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "gamepad",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "geolocation",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "geolocation",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "geolocation",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "gyroscope",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "gyroscope",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "gyroscope",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "haptics",
+      "support_level": "proposed",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": false
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "haptics",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "haptics",
+          "supported": false,
+          "unsupported_findings": [
+            {
+              "source": "playwright.console",
+              "level": "warning",
+              "text": "Error with Permissions-Policy header: Unrecognized feature: 'haptics'.",
+              "location": {
+                "url": "",
+                "line": 0,
+                "column": 0,
+                "lineNumber": 0,
+                "columnNumber": 0
+              }
+            }
+          ]
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "hid",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "hid",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "hid",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "identity-credentials-get",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "identity-credentials-get",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "identity-credentials-get",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "idle-detection",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "idle-detection",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "idle-detection",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "join-ad-interest-group",
+      "support_level": "experimental",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": false
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "join-ad-interest-group",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "join-ad-interest-group",
+          "supported": false,
+          "unsupported_findings": [
+            {
+              "source": "playwright.console",
+              "level": "warning",
+              "text": "Error with Permissions-Policy header: Unrecognized feature: 'join-ad-interest-group'.",
+              "location": {
+                "url": "",
+                "line": 0,
+                "column": 0,
+                "lineNumber": 0,
+                "columnNumber": 0
+              }
+            }
+          ]
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "keyboard-map",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "keyboard-map",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "keyboard-map",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "language-detector",
+      "support_level": "proposed",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "language-detector",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "language-detector",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "language-model",
+      "support_level": "proposed",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "language-model",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "language-model",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "local-fonts",
+      "support_level": "experimental",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "local-fonts",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "local-fonts",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "local-network",
+      "support_level": "experimental",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "local-network",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "local-network",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/mdn/browser-compat-data/refs/heads/main/http/headers/Permissions-Policy.json",
+      "source_name": "MDN"
+    },
+    {
+      "name": "local-network-access",
+      "support_level": "experimental",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "local-network-access",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "local-network-access",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/mdn/browser-compat-data/refs/heads/main/http/headers/Permissions-Policy.json",
+      "source_name": "MDN"
+    },
+    {
+      "name": "loopback-network",
+      "support_level": "experimental",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "loopback-network",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "loopback-network",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/mdn/browser-compat-data/refs/heads/main/http/headers/Permissions-Policy.json",
+      "source_name": "MDN"
+    },
+    {
+      "name": "magnetometer",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "magnetometer",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "magnetometer",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "manual-text",
+      "support_level": "proposed",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": false
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "manual-text",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "manual-text",
+          "supported": false,
+          "unsupported_findings": [
+            {
+              "source": "playwright.console",
+              "level": "warning",
+              "text": "Error with Permissions-Policy header: Unrecognized feature: 'manual-text'.",
+              "location": {
+                "url": "",
+                "line": 0,
+                "column": 0,
+                "lineNumber": 0,
+                "columnNumber": 0
+              }
+            }
+          ]
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "media-playback-while-not-visible",
+      "support_level": "experimental",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "media-playback-while-not-visible",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "media-playback-while-not-visible",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/mdn/browser-compat-data/refs/heads/main/http/headers/Permissions-Policy.json",
+      "source_name": "MDN"
+    },
+    {
+      "name": "mediasession",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": false
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "mediasession",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "mediasession",
+          "supported": false,
+          "unsupported_findings": [
+            {
+              "source": "playwright.console",
+              "level": "warning",
+              "text": "Error with Permissions-Policy header: Unrecognized feature: 'mediasession'.",
+              "location": {
+                "url": "",
+                "line": 0,
+                "column": 0,
+                "lineNumber": 0,
+                "columnNumber": 0
+              }
+            }
+          ]
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "microphone",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "microphone",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "microphone",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "midi",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "midi",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "midi",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "monetization",
+      "support_level": "experimental",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": false
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "monetization",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "monetization",
+          "supported": false,
+          "unsupported_findings": [
+            {
+              "source": "playwright.console",
+              "level": "warning",
+              "text": "Error with Permissions-Policy header: Unrecognized feature: 'monetization'.",
+              "location": {
+                "url": "",
+                "line": 0,
+                "column": 0,
+                "lineNumber": 0,
+                "columnNumber": 0
+              }
+            }
+          ]
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "navigation-override",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": false
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "navigation-override",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "navigation-override",
+          "supported": false,
+          "unsupported_findings": [
+            {
+              "source": "playwright.console",
+              "level": "warning",
+              "text": "Error with Permissions-Policy header: Unrecognized feature: 'navigation-override'.",
+              "location": {
+                "url": "",
+                "line": 0,
+                "column": 0,
+                "lineNumber": 0,
+                "columnNumber": 0
+              }
+            }
+          ]
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "on-device-speech-recognition",
+      "support_level": "experimental",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "on-device-speech-recognition",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "on-device-speech-recognition",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/mdn/browser-compat-data/refs/heads/main/http/headers/Permissions-Policy.json",
+      "source_name": "MDN"
+    },
+    {
+      "name": "otp-credentials",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "otp-credentials",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "otp-credentials",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "payment",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "payment",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "payment",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "picture-in-picture",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "picture-in-picture",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "picture-in-picture",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "private-state-token-issuance",
+      "support_level": "experimental",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "private-state-token-issuance",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "private-state-token-issuance",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/mdn/browser-compat-data/refs/heads/main/http/headers/Permissions-Policy.json",
+      "source_name": "MDN"
+    },
+    {
+      "name": "private-state-token-redemption",
+      "support_level": "experimental",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "private-state-token-redemption",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "private-state-token-redemption",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/mdn/browser-compat-data/refs/heads/main/http/headers/Permissions-Policy.json",
+      "source_name": "MDN"
+    },
+    {
+      "name": "publickey-credentials-create",
+      "support_level": "experimental",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "publickey-credentials-create",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "publickey-credentials-create",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/mdn/browser-compat-data/refs/heads/main/http/headers/Permissions-Policy.json",
+      "source_name": "MDN"
+    },
+    {
+      "name": "publickey-credentials-get",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "publickey-credentials-get",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "publickey-credentials-get",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "publickey-credentials-remote-client-data-json",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": false
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "publickey-credentials-remote-client-data-json",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "publickey-credentials-remote-client-data-json",
+          "supported": false,
+          "unsupported_findings": [
+            {
+              "source": "playwright.console",
+              "level": "warning",
+              "text": "Error with Permissions-Policy header: Unrecognized feature: 'publickey-credentials-remote-client-data-json'.",
+              "location": {
+                "url": "",
+                "line": 0,
+                "column": 0,
+                "lineNumber": 0,
+                "columnNumber": 0
+              }
+            }
+          ]
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "rewriter",
+      "support_level": "proposed",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "rewriter",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "rewriter",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "run-ad-auction",
+      "support_level": "experimental",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": false
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "run-ad-auction",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "run-ad-auction",
+          "supported": false,
+          "unsupported_findings": [
+            {
+              "source": "playwright.console",
+              "level": "warning",
+              "text": "Error with Permissions-Policy header: Unrecognized feature: 'run-ad-auction'.",
+              "location": {
+                "url": "",
+                "line": 0,
+                "column": 0,
+                "lineNumber": 0,
+                "columnNumber": 0
+              }
+            }
+          ]
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "screen-wake-lock",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "screen-wake-lock",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "screen-wake-lock",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "semantic-embedder",
+      "support_level": "",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "semantic-embedder",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "semantic-embedder",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5",
+      "source_name": "Chromium"
+    },
+    {
+      "name": "serial",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "serial",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "serial",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "smart-card",
+      "support_level": "experimental",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": false
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "smart-card",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "smart-card",
+          "supported": false,
+          "unsupported_findings": [
+            {
+              "source": "playwright.console",
+              "level": "warning",
+              "text": "Error with Permissions-Policy header: Unrecognized feature: 'smart-card'.",
+              "location": {
+                "url": "",
+                "line": 0,
+                "column": 0,
+                "lineNumber": 0,
+                "columnNumber": 0
+              }
+            }
+          ]
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "speaker-selection",
+      "support_level": "proposed",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "speaker-selection",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "speaker-selection",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "storage-access",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "storage-access",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "storage-access",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "sub-apps",
+      "support_level": "",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": false
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "sub-apps",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "sub-apps",
+          "supported": false,
+          "unsupported_findings": [
+            {
+              "source": "playwright.console",
+              "level": "warning",
+              "text": "Error with Permissions-Policy header: Unrecognized feature: 'sub-apps'.",
+              "location": {
+                "url": "",
+                "line": 0,
+                "column": 0,
+                "lineNumber": 0,
+                "columnNumber": 0
+              }
+            }
+          ]
+        }
+      },
+      "source": "https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5",
+      "source_name": "Chromium"
+    },
+    {
+      "name": "summarizer",
+      "support_level": "proposed",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "summarizer",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "summarizer",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "sync-script",
+      "support_level": "experimental",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": false
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "sync-script",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "sync-script",
+          "supported": false,
+          "unsupported_findings": [
+            {
+              "source": "playwright.console",
+              "level": "warning",
+              "text": "Error with Permissions-Policy header: Unrecognized feature: 'sync-script'.",
+              "location": {
+                "url": "",
+                "line": 0,
+                "column": 0,
+                "lineNumber": 0,
+                "columnNumber": 0
+              }
+            }
+          ]
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "sync-xhr",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "sync-xhr",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "sync-xhr",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "tool-composition",
+      "support_level": "",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": false
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "tool-composition",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "tool-composition",
+          "supported": false,
+          "unsupported_findings": [
+            {
+              "source": "playwright.console",
+              "level": "warning",
+              "text": "Error with Permissions-Policy header: Unrecognized feature: 'tool-composition'.",
+              "location": {
+                "url": "",
+                "line": 0,
+                "column": 0,
+                "lineNumber": 0,
+                "columnNumber": 0
+              }
+            }
+          ]
+        }
+      },
+      "source": "https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5",
+      "source_name": "Chromium"
+    },
+    {
+      "name": "tools",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "tools",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "tools",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "translator",
+      "support_level": "proposed",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "translator",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "translator",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "trust-token-redemption",
+      "support_level": "experimental",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": false
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "trust-token-redemption",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "trust-token-redemption",
+          "supported": false,
+          "unsupported_findings": [
+            {
+              "source": "playwright.console",
+              "level": "warning",
+              "text": "Error with Permissions-Policy header: Unrecognized feature: 'trust-token-redemption'.",
+              "location": {
+                "url": "",
+                "line": 0,
+                "column": 0,
+                "lineNumber": 0,
+                "columnNumber": 0
+              }
+            }
+          ]
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "unbounded-element",
+      "support_level": "",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "unbounded-element",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "unbounded-element",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5",
+      "source_name": "Chromium"
+    },
+    {
+      "name": "unload",
+      "support_level": "experimental",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "unload",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "unload",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "usb",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "usb",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "usb",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "usb-unrestricted",
+      "support_level": "",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": false
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "usb-unrestricted",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "usb-unrestricted",
+          "supported": false,
+          "unsupported_findings": [
+            {
+              "source": "playwright.console",
+              "level": "warning",
+              "text": "Error with Permissions-Policy header: Unrecognized feature: 'usb-unrestricted'.",
+              "location": {
+                "url": "",
+                "line": 0,
+                "column": 0,
+                "lineNumber": 0,
+                "columnNumber": 0
+              }
+            }
+          ]
+        }
+      },
+      "source": "https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5",
+      "source_name": "Chromium"
+    },
+    {
+      "name": "vertical-scroll",
+      "support_level": "experimental",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": false
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "vertical-scroll",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "vertical-scroll",
+          "supported": false,
+          "unsupported_findings": [
+            {
+              "source": "playwright.console",
+              "level": "warning",
+              "text": "Error with Permissions-Policy header: Unrecognized feature: 'vertical-scroll'.",
+              "location": {
+                "url": "",
+                "line": 0,
+                "column": 0,
+                "lineNumber": 0,
+                "columnNumber": 0
+              }
+            }
+          ]
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "web-app-installation",
+      "support_level": "experimental",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "web-app-installation",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "web-app-installation",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/mdn/browser-compat-data/refs/heads/main/http/headers/Permissions-Policy.json",
+      "source_name": "MDN"
+    },
+    {
+      "name": "web-printing",
+      "support_level": "",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": false
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "web-printing",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "web-printing",
+          "supported": false,
+          "unsupported_findings": [
+            {
+              "source": "playwright.console",
+              "level": "warning",
+              "text": "Error with Permissions-Policy header: Unrecognized feature: 'web-printing'.",
+              "location": {
+                "url": "",
+                "line": 0,
+                "column": 0,
+                "lineNumber": 0,
+                "columnNumber": 0
+              }
+            }
+          ]
+        }
+      },
+      "source": "https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5",
+      "source_name": "Chromium"
+    },
+    {
+      "name": "web-share",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": false
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "web-share",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "web-share",
+          "supported": false,
+          "unsupported_findings": [
+            {
+              "source": "playwright.console",
+              "level": "warning",
+              "text": "Error with Permissions-Policy header: Unrecognized feature: 'web-share'.",
+              "location": {
+                "url": "",
+                "line": 0,
+                "column": 0,
+                "lineNumber": 0,
+                "columnNumber": 0
+              }
+            }
+          ]
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "webnn",
+      "support_level": "",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": false
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "webnn",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "webnn",
+          "supported": false,
+          "unsupported_findings": [
+            {
+              "source": "playwright.console",
+              "level": "warning",
+              "text": "Error with Permissions-Policy header: Unrecognized feature: 'webnn'.",
+              "location": {
+                "url": "",
+                "line": 0,
+                "column": 0,
+                "lineNumber": 0,
+                "columnNumber": 0
+              }
+            }
+          ]
+        }
+      },
+      "source": "https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5",
+      "source_name": "Chromium"
+    },
+    {
+      "name": "window-management",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "window-management",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "window-management",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "window-placement",
+      "support_level": "retired",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": false
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "window-placement",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "window-placement",
+          "supported": false,
+          "unsupported_findings": [
+            {
+              "source": "playwright.console",
+              "level": "warning",
+              "text": "Error with Permissions-Policy header: Unrecognized feature: 'window-placement'.",
+              "location": {
+                "url": "",
+                "line": 0,
+                "column": 0,
+                "lineNumber": 0,
+                "columnNumber": 0
+              }
+            }
+          ]
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "writer",
+      "support_level": "proposed",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "writer",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "writer",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    },
+    {
+      "name": "xr-spatial-tracking",
+      "support_level": "standardized",
+      "browsers_support": {
+        "firefox_162.0.1": true,
+        "chromium_161.0.8219.4": true
+      },
+      "browsers_test_results": {
+        "firefox_162.0.1": {
+          "browser_name": "firefox",
+          "browser_version": "162.0.1",
+          "directive": "xr-spatial-tracking",
+          "supported": true,
+          "unsupported_findings": []
+        },
+        "chromium_161.0.8219.4": {
+          "browser_name": "chromium",
+          "browser_version": "161.0.8219.4",
+          "directive": "xr-spatial-tracking",
+          "supported": true,
+          "unsupported_findings": []
+        }
+      },
+      "source": "https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md",
+      "source_name": "W3C"
+    }
+  ],
+  "permissions_policy_header_values": {
+    "directives_supported_by_all_tested_browsers": "accelerometer=(), aria-notify=(), autoplay=(), camera=(), captured-surface-control=(), ch-device-memory=(), ch-downlink=(), ch-dpr=(), ch-ect=(), ch-prefers-color-scheme=(), ch-prefers-reduced-motion=(), ch-prefers-reduced-transparency=(), ch-rtt=(), ch-save-data=(), ch-ua=(), ch-ua-arch=(), ch-ua-bitness=(), ch-ua-form-factors=(), ch-ua-full-version=(), ch-ua-full-version-list=(), ch-ua-high-entropy-values=(), ch-ua-mobile=(), ch-ua-model=(), ch-ua-platform=(), ch-ua-platform-version=(), ch-ua-wow64=(), ch-viewport-height=(), ch-viewport-width=(), ch-width=(), clipboard-read=(), clipboard-write=(), compute-pressure=(), cross-origin-isolated=(), deferred-fetch=(), deferred-fetch-minimal=(), digital-credentials-create=(), digital-credentials-get=(), display-capture=(), encrypted-media=(), focus-without-user-activation=(), fullscreen=(), gamepad=(), geolocation=(), gyroscope=(), hid=(), identity-credentials-get=(), idle-detection=(), keyboard-map=(), language-detector=(), language-model=(), local-fonts=(), local-network=(), local-network-access=(), loopback-network=(), magnetometer=(), media-playback-while-not-visible=(), microphone=(), midi=(), on-device-speech-recognition=(), otp-credentials=(), payment=(), picture-in-picture=(), private-state-token-issuance=(), private-state-token-redemption=(), publickey-credentials-create=(), publickey-credentials-get=(), rewriter=(), screen-wake-lock=(), semantic-embedder=(), serial=(), speaker-selection=(), storage-access=(), summarizer=(), sync-xhr=(), tools=(), translator=(), unbounded-element=(), unload=(), usb=(), web-app-installation=(), window-management=(), writer=(), xr-spatial-tracking=()",
+    "all_directives_whatever_the_support": "accelerometer=(), all-screens-capture=(), ambient-light-sensor=(), aria-notify=(), attribution-reporting=(), autofill=(), autoplay=(), battery=(), bluetooth=(), browsing-topics=(), camera=(), captured-surface-control=(), ch-device-memory=(), ch-downlink=(), ch-dpr=(), ch-ect=(), ch-prefers-color-scheme=(), ch-prefers-reduced-motion=(), ch-prefers-reduced-transparency=(), ch-rtt=(), ch-save-data=(), ch-ua=(), ch-ua-arch=(), ch-ua-bitness=(), ch-ua-form-factors=(), ch-ua-full-version=(), ch-ua-full-version-list=(), ch-ua-high-entropy-values=(), ch-ua-mobile=(), ch-ua-model=(), ch-ua-platform=(), ch-ua-platform-version=(), ch-ua-wow64=(), ch-viewport-height=(), ch-viewport-width=(), ch-width=(), clipboard-read=(), clipboard-write=(), compute-pressure=(), controlled-frame=(), cross-origin-isolated=(), cross-origin-storage=(), deferred-fetch=(), deferred-fetch-minimal=(), device-attributes=(), digital-credentials-create=(), digital-credentials-get=(), direct-sockets=(), direct-sockets-multicast=(), display-capture=(), document-domain=(), encrypted-media=(), execution-while-not-rendered=(), execution-while-out-of-viewport=(), focus-without-user-activation=(), fullscreen=(), gamepad=(), geolocation=(), gyroscope=(), haptics=(), hid=(), identity-credentials-get=(), idle-detection=(), join-ad-interest-group=(), keyboard-map=(), language-detector=(), language-model=(), local-fonts=(), local-network=(), local-network-access=(), loopback-network=(), magnetometer=(), manual-text=(), media-playback-while-not-visible=(), mediasession=(), microphone=(), midi=(), monetization=(), navigation-override=(), on-device-speech-recognition=(), otp-credentials=(), payment=(), picture-in-picture=(), private-state-token-issuance=(), private-state-token-redemption=(), publickey-credentials-create=(), publickey-credentials-get=(), publickey-credentials-remote-client-data-json=(), rewriter=(), run-ad-auction=(), screen-wake-lock=(), semantic-embedder=(), serial=(), smart-card=(), speaker-selection=(), storage-access=(), sub-apps=(), summarizer=(), sync-script=(), sync-xhr=(), tool-composition=(), tools=(), translator=(), trust-token-redemption=(), unbounded-element=(), unload=(), usb=(), usb-unrestricted=(), vertical-scroll=(), web-app-installation=(), web-printing=(), web-share=(), webnn=(), window-management=(), window-placement=(), writer=(), xr-spatial-tracking=()",
+    "firefox_directives_supported_only": "accelerometer=(), all-screens-capture=(), ambient-light-sensor=(), aria-notify=(), attribution-reporting=(), autofill=(), autoplay=(), battery=(), bluetooth=(), browsing-topics=(), camera=(), captured-surface-control=(), ch-device-memory=(), ch-downlink=(), ch-dpr=(), ch-ect=(), ch-prefers-color-scheme=(), ch-prefers-reduced-motion=(), ch-prefers-reduced-transparency=(), ch-rtt=(), ch-save-data=(), ch-ua=(), ch-ua-arch=(), ch-ua-bitness=(), ch-ua-form-factors=(), ch-ua-full-version=(), ch-ua-full-version-list=(), ch-ua-high-entropy-values=(), ch-ua-mobile=(), ch-ua-model=(), ch-ua-platform=(), ch-ua-platform-version=(), ch-ua-wow64=(), ch-viewport-height=(), ch-viewport-width=(), ch-width=(), clipboard-read=(), clipboard-write=(), compute-pressure=(), controlled-frame=(), cross-origin-isolated=(), cross-origin-storage=(), deferred-fetch=(), deferred-fetch-minimal=(), device-attributes=(), digital-credentials-create=(), digital-credentials-get=(), direct-sockets=(), direct-sockets-multicast=(), display-capture=(), document-domain=(), encrypted-media=(), execution-while-not-rendered=(), execution-while-out-of-viewport=(), focus-without-user-activation=(), fullscreen=(), gamepad=(), geolocation=(), gyroscope=(), haptics=(), hid=(), identity-credentials-get=(), idle-detection=(), join-ad-interest-group=(), keyboard-map=(), language-detector=(), language-model=(), local-fonts=(), local-network=(), local-network-access=(), loopback-network=(), magnetometer=(), manual-text=(), media-playback-while-not-visible=(), mediasession=(), microphone=(), midi=(), monetization=(), navigation-override=(), on-device-speech-recognition=(), otp-credentials=(), payment=(), picture-in-picture=(), private-state-token-issuance=(), private-state-token-redemption=(), publickey-credentials-create=(), publickey-credentials-get=(), publickey-credentials-remote-client-data-json=(), rewriter=(), run-ad-auction=(), screen-wake-lock=(), semantic-embedder=(), serial=(), smart-card=(), speaker-selection=(), storage-access=(), sub-apps=(), summarizer=(), sync-script=(), sync-xhr=(), tool-composition=(), tools=(), translator=(), trust-token-redemption=(), unbounded-element=(), unload=(), usb=(), usb-unrestricted=(), vertical-scroll=(), web-app-installation=(), web-printing=(), web-share=(), webnn=(), window-management=(), window-placement=(), writer=(), xr-spatial-tracking=()",
+    "chromium_directives_supported_only": "accelerometer=(), aria-notify=(), autoplay=(), camera=(), captured-surface-control=(), ch-device-memory=(), ch-downlink=(), ch-dpr=(), ch-ect=(), ch-prefers-color-scheme=(), ch-prefers-reduced-motion=(), ch-prefers-reduced-transparency=(), ch-rtt=(), ch-save-data=(), ch-ua=(), ch-ua-arch=(), ch-ua-bitness=(), ch-ua-form-factors=(), ch-ua-full-version=(), ch-ua-full-version-list=(), ch-ua-high-entropy-values=(), ch-ua-mobile=(), ch-ua-model=(), ch-ua-platform=(), ch-ua-platform-version=(), ch-ua-wow64=(), ch-viewport-height=(), ch-viewport-width=(), ch-width=(), clipboard-read=(), clipboard-write=(), compute-pressure=(), cross-origin-isolated=(), deferred-fetch=(), deferred-fetch-minimal=(), digital-credentials-create=(), digital-credentials-get=(), display-capture=(), encrypted-media=(), focus-without-user-activation=(), fullscreen=(), gamepad=(), geolocation=(), gyroscope=(), hid=(), identity-credentials-get=(), idle-detection=(), keyboard-map=(), language-detector=(), language-model=(), local-fonts=(), local-network=(), local-network-access=(), loopback-network=(), magnetometer=(), media-playback-while-not-visible=(), microphone=(), midi=(), on-device-speech-recognition=(), otp-credentials=(), payment=(), picture-in-picture=(), private-state-token-issuance=(), private-state-token-redemption=(), publickey-credentials-create=(), publickey-credentials-get=(), rewriter=(), screen-wake-lock=(), semantic-embedder=(), serial=(), speaker-selection=(), storage-access=(), summarizer=(), sync-xhr=(), tools=(), translator=(), unbounded-element=(), unload=(), usb=(), web-app-installation=(), window-management=(), writer=(), xr-spatial-tracking=()"
+  }
+}

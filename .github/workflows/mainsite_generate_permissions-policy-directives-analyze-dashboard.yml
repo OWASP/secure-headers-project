@@ -1,0 +1,43 @@
+name: mainsite - Generate Permissions-Policy directives analyze dashboard
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'subprojects/permissions-policy-directives-analyzer/analyzer.py'
+  schedule:
+      - cron: '0 1 * * 1'
+permissions: read-all     
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write    
+    steps:
+    - uses: actions/checkout@v6
+    - name: Set up Python
+      uses: actions/setup-python@v7
+      with:
+        python-version: "3.14"
+    - name: Install dependencies
+      run: |
+        sudo apt-get install -y libatomic1 jq
+        cd subprojects/permissions-policy-directives-analyzer
+        python -m pip install --upgrade pip
+        pip install -r requirements.txt
+        playwright install --with-deps chromium firefox
+    - name: Generate the datasource
+      run: |
+        cd subprojects/permissions-policy-directives-analyzer
+        python analyzer.py
+        jq empty analyze-data.json
+    - name: Generate the dashboard
+      run: |
+        cd ci
+        python permissions_policy_directives_analyze_generate_dashboard.py
+    - name: Show generated content
+      run: |
+        git status
+    - name: Set up Git user
+      run: git config --global user.email "gha@github.com"; git config --global user.name "GHActionBot"
+    - name: Commit update
+      run: git commit -am "Sync Permissions-Policy directives analyze dashboard file"; git push        

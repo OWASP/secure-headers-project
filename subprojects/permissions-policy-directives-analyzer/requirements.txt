@@ -1,0 +1,3 @@
+httpx
+json5
+playwright
