@@ -4,11 +4,14 @@ Gather the directives and verify the support on FIREFOX and CHROMIUM.
 """
 
 import json
+import platform
 import re
+import sys
 import threading
 from dataclasses import asdict, dataclass, field
 from datetime import UTC, datetime
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from importlib.metadata import version
 from typing import Any
 from urllib.parse import parse_qs, quote, urlparse
 
@@ -19,12 +22,12 @@ from playwright.sync_api import sync_playwright
 ########################################
 # Constants
 ########################################
+TEST_BROWSERS = ["firefox", "chromium"]
 DIRECTIVES_TO_SKIP_BECAUSE_ARE_INVALID_NAMES = ["frobulate", "wildcards"]
-DENY_ALLOW_LISTS_EXPRESSION = "()"
+DENY_ALLOWLISTS_EXPRESSION = "()"
 EXECUTION_DATETIME_UTC = datetime.now(UTC).strftime("%Y-%m-%d %H:%M:%S")
 DEFAULT_ENCODING = "utf-8"
 TEST_HTML_CONTENT = b"<!DOCTYPE html><html><head><link rel='icon' href='data:,'></head><body></body></html>"
-TEST_BROWSERS = ["firefox", "chromium"]
 HTTP_REQUEST_TIMEOUT_IN_SECONDS = 20
 # See https://github.com/mozilla-firefox/firefox/blob/fdd757a2e09c9471cddf383e64e631e4ce178499/modules/libpref/init/StaticPrefList.yaml#L4942-L4957
 FIREFOX_USER_PREFS = {"dom.security.featurePolicy.webidl.enabled": True, "dom.security.featurePolicy.header.enabled": True, "dom.security.featurePolicy.experimental.enabled": True}
@@ -158,6 +161,28 @@ def extract_directives_collection_from_source_w3c() -> set[PermissionsPolicyDire
             directives.add(directive)
     return directives
 
+##############################################
+# Utilities functions to get OS information
+##############################################
+
+
+def get_os_info():
+    system = platform.system()
+    if system == "Windows":
+        release = platform.release()
+        # Windows 11 starts at build 22000; older Pythons report it as 10
+        if release == "10" and sys.getwindowsversion().build >= 22000:
+            release = "11"
+        return f"Windows {release}"
+    elif system == "Linux":
+        try:
+            info = platform.freedesktop_os_release()  # Python 3.10+
+            return f"{info.get('NAME', 'Linux')} {info.get('VERSION_ID', '')}".strip()
+        except (AttributeError, OSError):
+            return f"Linux {platform.release()}"
+    elif system == "Darwin":
+        return f"macOS {platform.mac_ver()[0]}"
+    return f"{system} {platform.release()}"
 
 ##########################################
 # Utilities functions to test directives
@@ -173,7 +198,7 @@ def make_permissions_policy_handler():
             self.send_header("Content-Type", "text/html; charset=utf-8")
             self.send_header("Content-Length", str(len(TEST_HTML_CONTENT)))
             if directive is not None and len(directive) > 0:
-                self.send_header("Permissions-Policy", f"{directive[0]}={DENY_ALLOW_LISTS_EXPRESSION}")
+                self.send_header("Permissions-Policy", f"{directive[0]}={DENY_ALLOWLISTS_EXPRESSION}")
             self.end_headers()
             self.wfile.write(TEST_HTML_CONTENT)
 
@@ -257,13 +282,18 @@ def test_directive(playwright, browser_name: str, url: str, directive_name: str)
 
 
 if __name__ == "__main__":
+    current_git_commit_hash = "NA"
+    if len(sys.argv) == 2:
+        current_git_commit_hash = sys.argv[1].strip()
     results = []
+    test_browsers_count = len(TEST_BROWSERS)
     print("[+] Extract directives from sources.")
     # Extract all directive names using the order of sources that provide the most detailed information about the support
     # Ensure that all directive have a name and they are valid directives
     directives = extract_directives_collection_from_source_w3c() | extract_directives_collection_from_source_mdn() | extract_directives_collection_from_source_chromium()
     directives = {d for d in directives if d.key and d.key not in DIRECTIVES_TO_SKIP_BECAUSE_ARE_INVALID_NAMES}
-    print(f"{len(directives)} directives extracted.")
+    directives_count = len(directives)
+    print(f"{directives_count} directives extracted.")
     # Start the local web server to test directives
     server, base_url = start_local_server()
     test_url_template = f"{base_url}/?directive=%s"
@@ -283,13 +313,28 @@ if __name__ == "__main__":
         server.shutdown()
         server.server_close()
         print("[+] Local test web server stopped.")
+    print("[+] Check that results are present for each tested browser...")
+    result_count = 0
+    for directive in directives:
+        result_count += len(directive.browsers_support)
+    if result_count != (test_browsers_count * directives_count):
+        raise Exception(f"Results are NOT present for each tested browser ==> (result_count:{result_count}) != (directives_count:{directives_count} * test_browsers_count:{test_browsers_count}).")  # noqa: TRY002
+    else:
+        print(f"OK, there are {result_count} test results for a total of {directives_count} directives against {test_browsers_count} browsers.")
     print("[+] Save analysis data...")
     ordered_directives = sorted(directives, key=lambda d: d.key)
-    global_analysis_data = {"last_verification_date_utc": EXECUTION_DATETIME_UTC, "analysis_data": [asdict(d) for d in ordered_directives], "permissions_policy_header_values": {}}
+    global_analysis_data = {
+        "last_verification_date_utc": EXECUTION_DATETIME_UTC,
+        "playwright_version": version("playwright"),
+        "current_git_commit_hash": current_git_commit_hash,
+        "analysis_operating_system": get_os_info(),
+        "analysis_data": [asdict(d) for d in ordered_directives],
+        "permissions_policy_header_values": {}
+    }
     # Generate the different value for the header "Permissions-Policy" using directives supports
     header_values = {"directives_supported_by_all_tested_browsers": [], "all_directives_whatever_the_support": []}
     for directive in ordered_directives:
-        directive_expr = f"{directive.key}={DENY_ALLOW_LISTS_EXPRESSION}"
+        directive_expr = f"{directive.key}={DENY_ALLOWLISTS_EXPRESSION}"
         header_values["all_directives_whatever_the_support"].append(directive_expr)
         if directive.is_supported_by_all_browsers:
             header_values["directives_supported_by_all_tested_browsers"].append(directive_expr)
