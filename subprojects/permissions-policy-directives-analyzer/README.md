@@ -12,7 +12,9 @@
 
 ## Support information
 
-📦 The file [analyze-data.json](analyze-data.json) contains the test results of the last run. This file is used by the **mainsite** to generate the report.
+📦 The file [analyze-data.json](analyze-data.json) contains the test results of the last run.
+
+📊 This file is used by the **mainsite** to generate the report via this [script](../../ci/permissions_policy_directives_analyze_generate_dashboard.py) and [workflow](../../.github/workflows/mainsite_generate_permissions-policy-directives-analyze-dashboard.yml).
 
 ## Run the analyze
 

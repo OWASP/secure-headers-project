@@ -30,4 +30,14 @@ jobs:
         cd subprojects/permissions-policy-directives-analyzer
         python analyzer.py
         jq empty analyze-data.json
-
+    - name: Generate the dashboard
+      run: |
+        cd ci
+        python permissions_policy_directives_analyze_generate_dashboard.py
+    - name: Show generated content
+      run: |
+        git status
+    - name: Set up Git user
+      run: git config --global user.email "gha@github.com"; git config --global user.name "GHActionBot"
+    - name: Commit update
+      run: git commit -am "Sync Permissions-Policy directives analyze dashboard file"; git push        
