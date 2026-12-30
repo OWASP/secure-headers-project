@@ -9,12 +9,13 @@ permalink: /permissions-policy-directives-analyze-dashboard/
 
 # Permissions-Policy Directives Analyze Dashboard
 
-> 📅 Last verification (UTC): 2026-12-30 06:11:46
+> 📅 Last verification (UTC): 2026-12-30 06:19:52
 
 ## Analysis remarks and technical context
 
-* Playwright version used was `1.64.0`.
-* Analysis was executed on `Windows 11`.
+* Playwright version used was `1.66.1`.
+* Analysis was executed on `Ubuntu 26.04`.
+* Firefox 162.0.1 indicate support for non existing directive (tested with 'dummy-canary-bvwpsxct') so results for this browser seems not accurate.
 
 
 ## Values that can be used depending on the target context
@@ -22,7 +23,7 @@ permalink: /permissions-policy-directives-analyze-dashboard/
 ### Directives supported by all tested browsers
 
 ```text
-Permissions-Policy: aria-notify=(), autoplay=(), camera=(), digital-credentials-create=(), digital-credentials-get=(), display-capture=(), encrypted-media=(), fullscreen=(), gamepad=(), geolocation=(), local-network=(), loopback-network=(), microphone=(), midi=(), on-device-speech-recognition=(), payment=(), picture-in-picture=(), publickey-credentials-create=(), publickey-credentials-get=(), screen-wake-lock=(), serial=(), speaker-selection=(), storage-access=(), xr-spatial-tracking=()
+Permissions-Policy: accelerometer=(), aria-notify=(), autoplay=(), camera=(), captured-surface-control=(), ch-device-memory=(), ch-downlink=(), ch-dpr=(), ch-ect=(), ch-prefers-color-scheme=(), ch-prefers-reduced-motion=(), ch-prefers-reduced-transparency=(), ch-rtt=(), ch-save-data=(), ch-ua=(), ch-ua-arch=(), ch-ua-bitness=(), ch-ua-form-factors=(), ch-ua-full-version=(), ch-ua-full-version-list=(), ch-ua-high-entropy-values=(), ch-ua-mobile=(), ch-ua-model=(), ch-ua-platform=(), ch-ua-platform-version=(), ch-ua-wow64=(), ch-viewport-height=(), ch-viewport-width=(), ch-width=(), clipboard-read=(), clipboard-write=(), compute-pressure=(), cross-origin-isolated=(), deferred-fetch=(), deferred-fetch-minimal=(), digital-credentials-create=(), digital-credentials-get=(), display-capture=(), encrypted-media=(), focus-without-user-activation=(), fullscreen=(), gamepad=(), geolocation=(), gyroscope=(), hid=(), identity-credentials-get=(), idle-detection=(), keyboard-map=(), language-detector=(), language-model=(), local-fonts=(), local-network=(), local-network-access=(), loopback-network=(), magnetometer=(), media-playback-while-not-visible=(), microphone=(), midi=(), on-device-speech-recognition=(), otp-credentials=(), payment=(), picture-in-picture=(), private-state-token-issuance=(), private-state-token-redemption=(), publickey-credentials-create=(), publickey-credentials-get=(), rewriter=(), screen-wake-lock=(), semantic-embedder=(), serial=(), speaker-selection=(), storage-access=(), summarizer=(), sync-xhr=(), tools=(), translator=(), unbounded-element=(), unload=(), usb=(), web-app-installation=(), window-management=(), writer=(), xr-spatial-tracking=()
 ```
 
 ### All directives whatever the support
@@ -31,16 +32,16 @@ Permissions-Policy: aria-notify=(), autoplay=(), camera=(), digital-credentials-
 Permissions-Policy: accelerometer=(), all-screens-capture=(), ambient-light-sensor=(), aria-notify=(), attribution-reporting=(), autofill=(), autoplay=(), battery=(), bluetooth=(), browsing-topics=(), camera=(), captured-surface-control=(), ch-device-memory=(), ch-downlink=(), ch-dpr=(), ch-ect=(), ch-prefers-color-scheme=(), ch-prefers-reduced-motion=(), ch-prefers-reduced-transparency=(), ch-rtt=(), ch-save-data=(), ch-ua=(), ch-ua-arch=(), ch-ua-bitness=(), ch-ua-form-factors=(), ch-ua-full-version=(), ch-ua-full-version-list=(), ch-ua-high-entropy-values=(), ch-ua-mobile=(), ch-ua-model=(), ch-ua-platform=(), ch-ua-platform-version=(), ch-ua-wow64=(), ch-viewport-height=(), ch-viewport-width=(), ch-width=(), clipboard-read=(), clipboard-write=(), compute-pressure=(), controlled-frame=(), cross-origin-isolated=(), cross-origin-storage=(), deferred-fetch=(), deferred-fetch-minimal=(), device-attributes=(), digital-credentials-create=(), digital-credentials-get=(), direct-sockets=(), direct-sockets-multicast=(), display-capture=(), document-domain=(), encrypted-media=(), execution-while-not-rendered=(), execution-while-out-of-viewport=(), focus-without-user-activation=(), fullscreen=(), gamepad=(), geolocation=(), gyroscope=(), haptics=(), hid=(), identity-credentials-get=(), idle-detection=(), join-ad-interest-group=(), keyboard-map=(), language-detector=(), language-model=(), local-fonts=(), local-network=(), local-network-access=(), loopback-network=(), magnetometer=(), manual-text=(), media-playback-while-not-visible=(), mediasession=(), microphone=(), midi=(), monetization=(), navigation-override=(), on-device-speech-recognition=(), otp-credentials=(), payment=(), picture-in-picture=(), private-state-token-issuance=(), private-state-token-redemption=(), publickey-credentials-create=(), publickey-credentials-get=(), publickey-credentials-remote-client-data-json=(), rewriter=(), run-ad-auction=(), screen-wake-lock=(), semantic-embedder=(), serial=(), smart-card=(), speaker-selection=(), storage-access=(), sub-apps=(), summarizer=(), sync-script=(), sync-xhr=(), tool-composition=(), tools=(), translator=(), trust-token-redemption=(), unbounded-element=(), unload=(), usb=(), usb-unrestricted=(), vertical-scroll=(), web-app-installation=(), web-printing=(), web-share=(), webnn=(), window-management=(), window-placement=(), writer=(), xr-spatial-tracking=()
 ```
 
-### Chromium directives supported only
-
-```text
-Permissions-Policy: accelerometer=(), aria-notify=(), autoplay=(), bluetooth=(), browsing-topics=(), camera=(), captured-surface-control=(), ch-device-memory=(), ch-downlink=(), ch-dpr=(), ch-ect=(), ch-prefers-color-scheme=(), ch-prefers-reduced-motion=(), ch-prefers-reduced-transparency=(), ch-rtt=(), ch-save-data=(), ch-ua=(), ch-ua-arch=(), ch-ua-bitness=(), ch-ua-form-factors=(), ch-ua-full-version=(), ch-ua-full-version-list=(), ch-ua-high-entropy-values=(), ch-ua-mobile=(), ch-ua-model=(), ch-ua-platform=(), ch-ua-platform-version=(), ch-ua-wow64=(), ch-viewport-height=(), ch-viewport-width=(), ch-width=(), clipboard-read=(), clipboard-write=(), compute-pressure=(), cross-origin-isolated=(), deferred-fetch=(), deferred-fetch-minimal=(), digital-credentials-create=(), digital-credentials-get=(), display-capture=(), encrypted-media=(), focus-without-user-activation=(), fullscreen=(), gamepad=(), geolocation=(), gyroscope=(), hid=(), identity-credentials-get=(), idle-detection=(), keyboard-map=(), language-detector=(), language-model=(), local-fonts=(), local-network=(), local-network-access=(), loopback-network=(), magnetometer=(), media-playback-while-not-visible=(), microphone=(), midi=(), on-device-speech-recognition=(), otp-credentials=(), payment=(), picture-in-picture=(), private-state-token-issuance=(), private-state-token-redemption=(), publickey-credentials-create=(), publickey-credentials-get=(), rewriter=(), screen-wake-lock=(), serial=(), speaker-selection=(), storage-access=(), summarizer=(), sync-xhr=(), tools=(), translator=(), unload=(), usb=(), web-app-installation=(), window-management=(), writer=(), xr-spatial-tracking=()
-```
-
 ### Firefox directives supported only
 
 ```text
-Permissions-Policy: aria-notify=(), autoplay=(), camera=(), digital-credentials-create=(), digital-credentials-get=(), display-capture=(), document-domain=(), encrypted-media=(), fullscreen=(), gamepad=(), geolocation=(), local-network=(), loopback-network=(), microphone=(), midi=(), on-device-speech-recognition=(), payment=(), picture-in-picture=(), publickey-credentials-create=(), publickey-credentials-get=(), screen-wake-lock=(), serial=(), speaker-selection=(), storage-access=(), web-share=(), xr-spatial-tracking=()
+Permissions-Policy: accelerometer=(), all-screens-capture=(), ambient-light-sensor=(), aria-notify=(), attribution-reporting=(), autofill=(), autoplay=(), battery=(), bluetooth=(), browsing-topics=(), camera=(), captured-surface-control=(), ch-device-memory=(), ch-downlink=(), ch-dpr=(), ch-ect=(), ch-prefers-color-scheme=(), ch-prefers-reduced-motion=(), ch-prefers-reduced-transparency=(), ch-rtt=(), ch-save-data=(), ch-ua=(), ch-ua-arch=(), ch-ua-bitness=(), ch-ua-form-factors=(), ch-ua-full-version=(), ch-ua-full-version-list=(), ch-ua-high-entropy-values=(), ch-ua-mobile=(), ch-ua-model=(), ch-ua-platform=(), ch-ua-platform-version=(), ch-ua-wow64=(), ch-viewport-height=(), ch-viewport-width=(), ch-width=(), clipboard-read=(), clipboard-write=(), compute-pressure=(), controlled-frame=(), cross-origin-isolated=(), cross-origin-storage=(), deferred-fetch=(), deferred-fetch-minimal=(), device-attributes=(), digital-credentials-create=(), digital-credentials-get=(), direct-sockets=(), direct-sockets-multicast=(), display-capture=(), document-domain=(), encrypted-media=(), execution-while-not-rendered=(), execution-while-out-of-viewport=(), focus-without-user-activation=(), fullscreen=(), gamepad=(), geolocation=(), gyroscope=(), haptics=(), hid=(), identity-credentials-get=(), idle-detection=(), join-ad-interest-group=(), keyboard-map=(), language-detector=(), language-model=(), local-fonts=(), local-network=(), local-network-access=(), loopback-network=(), magnetometer=(), manual-text=(), media-playback-while-not-visible=(), mediasession=(), microphone=(), midi=(), monetization=(), navigation-override=(), on-device-speech-recognition=(), otp-credentials=(), payment=(), picture-in-picture=(), private-state-token-issuance=(), private-state-token-redemption=(), publickey-credentials-create=(), publickey-credentials-get=(), publickey-credentials-remote-client-data-json=(), rewriter=(), run-ad-auction=(), screen-wake-lock=(), semantic-embedder=(), serial=(), smart-card=(), speaker-selection=(), storage-access=(), sub-apps=(), summarizer=(), sync-script=(), sync-xhr=(), tool-composition=(), tools=(), translator=(), trust-token-redemption=(), unbounded-element=(), unload=(), usb=(), usb-unrestricted=(), vertical-scroll=(), web-app-installation=(), web-printing=(), web-share=(), webnn=(), window-management=(), window-placement=(), writer=(), xr-spatial-tracking=()
+```
+
+### Chromium directives supported only
+
+```text
+Permissions-Policy: accelerometer=(), aria-notify=(), autoplay=(), camera=(), captured-surface-control=(), ch-device-memory=(), ch-downlink=(), ch-dpr=(), ch-ect=(), ch-prefers-color-scheme=(), ch-prefers-reduced-motion=(), ch-prefers-reduced-transparency=(), ch-rtt=(), ch-save-data=(), ch-ua=(), ch-ua-arch=(), ch-ua-bitness=(), ch-ua-form-factors=(), ch-ua-full-version=(), ch-ua-full-version-list=(), ch-ua-high-entropy-values=(), ch-ua-mobile=(), ch-ua-model=(), ch-ua-platform=(), ch-ua-platform-version=(), ch-ua-wow64=(), ch-viewport-height=(), ch-viewport-width=(), ch-width=(), clipboard-read=(), clipboard-write=(), compute-pressure=(), cross-origin-isolated=(), deferred-fetch=(), deferred-fetch-minimal=(), digital-credentials-create=(), digital-credentials-get=(), display-capture=(), encrypted-media=(), focus-without-user-activation=(), fullscreen=(), gamepad=(), geolocation=(), gyroscope=(), hid=(), identity-credentials-get=(), idle-detection=(), keyboard-map=(), language-detector=(), language-model=(), local-fonts=(), local-network=(), local-network-access=(), loopback-network=(), magnetometer=(), media-playback-while-not-visible=(), microphone=(), midi=(), on-device-speech-recognition=(), otp-credentials=(), payment=(), picture-in-picture=(), private-state-token-issuance=(), private-state-token-redemption=(), publickey-credentials-create=(), publickey-credentials-get=(), rewriter=(), screen-wake-lock=(), semantic-embedder=(), serial=(), speaker-selection=(), storage-access=(), summarizer=(), sync-xhr=(), tools=(), translator=(), unbounded-element=(), unload=(), usb=(), web-app-installation=(), window-management=(), writer=(), xr-spatial-tracking=()
 ```
 
 
@@ -54,123 +55,123 @@ Permissions-Policy: aria-notify=(), autoplay=(), camera=(), digital-credentials-
 * 🟩 Directive supported by the browser in the version tested.
 * 🟥 Directive not supported by the browser in the version tested.
 
-|Directive name|Support level|Source|Firefox 157.0|Chromium 156.0.8078.4|
+|Directive name|Support level|Source|Firefox 162.0.1|Chromium 161.0.8219.4|
 | --- | --- | --- | --- | --- |
-|`accelerometer`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟩|
-|`all-screens-capture`|experimental|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟥|
-|`ambient-light-sensor`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟥|
+|`accelerometer`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
+|`all-screens-capture`|experimental|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟥|
+|`ambient-light-sensor`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟥|
 |`aria-notify`|experimental|[MDN](https://raw.githubusercontent.com/mdn/browser-compat-data/refs/heads/main/http/headers/Permissions-Policy.json)|🟩|🟩|
-|`attribution-reporting`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟥|
-|`autofill`|proposed|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟥|
+|`attribution-reporting`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟥|
+|`autofill`|proposed|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟥|
 |`autoplay`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
-|`battery`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟥|
-|`bluetooth`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟩|
-|`browsing-topics`|experimental|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟩|
+|`battery`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟥|
+|`bluetooth`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟥|
+|`browsing-topics`|experimental|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟥|
 |`camera`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
-|`captured-surface-control`|experimental|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟩|
-|`ch-device-memory`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟥|🟩|
-|`ch-downlink`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟥|🟩|
-|`ch-dpr`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟥|🟩|
-|`ch-ect`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟥|🟩|
-|`ch-prefers-color-scheme`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟥|🟩|
-|`ch-prefers-reduced-motion`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟥|🟩|
-|`ch-prefers-reduced-transparency`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟥|🟩|
-|`ch-rtt`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟥|🟩|
-|`ch-save-data`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟥|🟩|
-|`ch-ua`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟩|
-|`ch-ua-arch`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟩|
-|`ch-ua-bitness`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟩|
-|`ch-ua-form-factors`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟥|🟩|
-|`ch-ua-full-version`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟩|
-|`ch-ua-full-version-list`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟩|
-|`ch-ua-high-entropy-values`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟩|
-|`ch-ua-mobile`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟩|
-|`ch-ua-model`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟩|
-|`ch-ua-platform`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟩|
-|`ch-ua-platform-version`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟩|
-|`ch-ua-wow64`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟩|
-|`ch-viewport-height`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟥|🟩|
-|`ch-viewport-width`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟥|🟩|
-|`ch-width`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟥|🟩|
-|`clipboard-read`|proposed|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟩|
-|`clipboard-write`|proposed|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟩|
-|`compute-pressure`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟩|
-|`controlled-frame`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟥|🟥|
-|`cross-origin-isolated`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟩|
-|`cross-origin-storage`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟥|🟥|
-|`deferred-fetch`|proposed|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟩|
-|`deferred-fetch-minimal`|experimental|[MDN](https://raw.githubusercontent.com/mdn/browser-compat-data/refs/heads/main/http/headers/Permissions-Policy.json)|🟥|🟩|
-|`device-attributes`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟥|🟥|
+|`captured-surface-control`|experimental|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
+|`ch-device-memory`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟩|🟩|
+|`ch-downlink`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟩|🟩|
+|`ch-dpr`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟩|🟩|
+|`ch-ect`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟩|🟩|
+|`ch-prefers-color-scheme`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟩|🟩|
+|`ch-prefers-reduced-motion`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟩|🟩|
+|`ch-prefers-reduced-transparency`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟩|🟩|
+|`ch-rtt`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟩|🟩|
+|`ch-save-data`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟩|🟩|
+|`ch-ua`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
+|`ch-ua-arch`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
+|`ch-ua-bitness`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
+|`ch-ua-form-factors`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟩|🟩|
+|`ch-ua-full-version`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
+|`ch-ua-full-version-list`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
+|`ch-ua-high-entropy-values`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
+|`ch-ua-mobile`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
+|`ch-ua-model`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
+|`ch-ua-platform`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
+|`ch-ua-platform-version`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
+|`ch-ua-wow64`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
+|`ch-viewport-height`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟩|🟩|
+|`ch-viewport-width`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟩|🟩|
+|`ch-width`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟩|🟩|
+|`clipboard-read`|proposed|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
+|`clipboard-write`|proposed|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
+|`compute-pressure`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
+|`controlled-frame`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟩|🟥|
+|`cross-origin-isolated`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
+|`cross-origin-storage`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟩|🟥|
+|`deferred-fetch`|proposed|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
+|`deferred-fetch-minimal`|experimental|[MDN](https://raw.githubusercontent.com/mdn/browser-compat-data/refs/heads/main/http/headers/Permissions-Policy.json)|🟩|🟩|
+|`device-attributes`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟩|🟥|
 |`digital-credentials-create`|experimental|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
 |`digital-credentials-get`|experimental|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
-|`direct-sockets`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟥|
-|`direct-sockets-multicast`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟥|🟥|
+|`direct-sockets`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟥|
+|`direct-sockets-multicast`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟩|🟥|
 |`display-capture`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
 |`document-domain`|retired|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟥|
 |`encrypted-media`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
-|`execution-while-not-rendered`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟥|
-|`execution-while-out-of-viewport`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟥|
-|`focus-without-user-activation`|experimental|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟩|
+|`execution-while-not-rendered`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟥|
+|`execution-while-out-of-viewport`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟥|
+|`focus-without-user-activation`|experimental|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
 |`fullscreen`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
 |`gamepad`|proposed|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
 |`geolocation`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
-|`gyroscope`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟩|
-|`haptics`|proposed|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟥|
-|`hid`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟩|
-|`identity-credentials-get`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟩|
-|`idle-detection`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟩|
-|`join-ad-interest-group`|experimental|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟥|
-|`keyboard-map`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟩|
-|`language-detector`|proposed|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟩|
-|`language-model`|proposed|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟩|
-|`local-fonts`|experimental|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟩|
+|`gyroscope`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
+|`haptics`|proposed|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟥|
+|`hid`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
+|`identity-credentials-get`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
+|`idle-detection`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
+|`join-ad-interest-group`|experimental|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟥|
+|`keyboard-map`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
+|`language-detector`|proposed|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
+|`language-model`|proposed|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
+|`local-fonts`|experimental|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
 |`local-network`|experimental|[MDN](https://raw.githubusercontent.com/mdn/browser-compat-data/refs/heads/main/http/headers/Permissions-Policy.json)|🟩|🟩|
-|`local-network-access`|experimental|[MDN](https://raw.githubusercontent.com/mdn/browser-compat-data/refs/heads/main/http/headers/Permissions-Policy.json)|🟥|🟩|
+|`local-network-access`|experimental|[MDN](https://raw.githubusercontent.com/mdn/browser-compat-data/refs/heads/main/http/headers/Permissions-Policy.json)|🟩|🟩|
 |`loopback-network`|experimental|[MDN](https://raw.githubusercontent.com/mdn/browser-compat-data/refs/heads/main/http/headers/Permissions-Policy.json)|🟩|🟩|
-|`magnetometer`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟩|
-|`manual-text`|proposed|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟥|
-|`media-playback-while-not-visible`|experimental|[MDN](https://raw.githubusercontent.com/mdn/browser-compat-data/refs/heads/main/http/headers/Permissions-Policy.json)|🟥|🟩|
-|`mediasession`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟥|
+|`magnetometer`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
+|`manual-text`|proposed|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟥|
+|`media-playback-while-not-visible`|experimental|[MDN](https://raw.githubusercontent.com/mdn/browser-compat-data/refs/heads/main/http/headers/Permissions-Policy.json)|🟩|🟩|
+|`mediasession`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟥|
 |`microphone`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
 |`midi`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
-|`monetization`|experimental|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟥|
-|`navigation-override`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟥|
+|`monetization`|experimental|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟥|
+|`navigation-override`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟥|
 |`on-device-speech-recognition`|experimental|[MDN](https://raw.githubusercontent.com/mdn/browser-compat-data/refs/heads/main/http/headers/Permissions-Policy.json)|🟩|🟩|
-|`otp-credentials`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟩|
+|`otp-credentials`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
 |`payment`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
 |`picture-in-picture`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
-|`private-state-token-issuance`|experimental|[MDN](https://raw.githubusercontent.com/mdn/browser-compat-data/refs/heads/main/http/headers/Permissions-Policy.json)|🟥|🟩|
-|`private-state-token-redemption`|experimental|[MDN](https://raw.githubusercontent.com/mdn/browser-compat-data/refs/heads/main/http/headers/Permissions-Policy.json)|🟥|🟩|
+|`private-state-token-issuance`|experimental|[MDN](https://raw.githubusercontent.com/mdn/browser-compat-data/refs/heads/main/http/headers/Permissions-Policy.json)|🟩|🟩|
+|`private-state-token-redemption`|experimental|[MDN](https://raw.githubusercontent.com/mdn/browser-compat-data/refs/heads/main/http/headers/Permissions-Policy.json)|🟩|🟩|
 |`publickey-credentials-create`|experimental|[MDN](https://raw.githubusercontent.com/mdn/browser-compat-data/refs/heads/main/http/headers/Permissions-Policy.json)|🟩|🟩|
 |`publickey-credentials-get`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
-|`publickey-credentials-remote-client-data-json`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟥|
-|`rewriter`|proposed|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟩|
-|`run-ad-auction`|experimental|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟥|
+|`publickey-credentials-remote-client-data-json`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟥|
+|`rewriter`|proposed|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
+|`run-ad-auction`|experimental|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟥|
 |`screen-wake-lock`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
-|`semantic-embedder`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟥|🟥|
+|`semantic-embedder`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟩|🟩|
 |`serial`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
-|`smart-card`|experimental|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟥|
+|`smart-card`|experimental|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟥|
 |`speaker-selection`|proposed|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
 |`storage-access`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
-|`sub-apps`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟥|🟥|
-|`summarizer`|proposed|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟩|
-|`sync-script`|experimental|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟥|
-|`sync-xhr`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟩|
-|`tool-composition`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟥|🟥|
-|`tools`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟩|
-|`translator`|proposed|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟩|
-|`trust-token-redemption`|experimental|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟥|
-|`unbounded-element`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟥|🟥|
-|`unload`|experimental|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟩|
-|`usb`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟩|
-|`usb-unrestricted`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟥|🟥|
-|`vertical-scroll`|experimental|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟥|
-|`web-app-installation`|experimental|[MDN](https://raw.githubusercontent.com/mdn/browser-compat-data/refs/heads/main/http/headers/Permissions-Policy.json)|🟥|🟩|
-|`web-printing`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟥|🟥|
+|`sub-apps`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟩|🟥|
+|`summarizer`|proposed|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
+|`sync-script`|experimental|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟥|
+|`sync-xhr`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
+|`tool-composition`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟩|🟥|
+|`tools`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
+|`translator`|proposed|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
+|`trust-token-redemption`|experimental|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟥|
+|`unbounded-element`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟩|🟩|
+|`unload`|experimental|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
+|`usb`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
+|`usb-unrestricted`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟩|🟥|
+|`vertical-scroll`|experimental|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟥|
+|`web-app-installation`|experimental|[MDN](https://raw.githubusercontent.com/mdn/browser-compat-data/refs/heads/main/http/headers/Permissions-Policy.json)|🟩|🟩|
+|`web-printing`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟩|🟥|
 |`web-share`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟥|
-|`webnn`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟥|🟥|
-|`window-management`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟩|
-|`window-placement`|retired|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟥|
-|`writer`|proposed|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟥|🟩|
+|`webnn`||[Chromium](https://raw.githubusercontent.com/chromium/chromium/refs/heads/main/services/network/public/cpp/permissions_policy/permissions_policy_features.json5)|🟩|🟥|
+|`window-management`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
+|`window-placement`|retired|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟥|
+|`writer`|proposed|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
 |`xr-spatial-tracking`|standardized|[W3C](https://raw.githubusercontent.com/w3c/webappsec-permissions-policy/refs/heads/main/features.md)|🟩|🟩|
 
