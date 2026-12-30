@@ -24,6 +24,10 @@ permalink: /permissions-policy-directives-analyze-dashboard/
 
 > 📅 Last verification (UTC): {EXECUTION_DATETIME_UTC}
 
+## Analysis remarks and technical context
+
+%s
+
 ## Values that can be used depending on the target context
 
 %s
@@ -46,6 +50,14 @@ def load_data():
         data = json.load(f)
     return data
 
+
+def format_analysis_remarks_and_tech_context_md_area(data):
+    md_content = f"* Playwright version used was `{data["playwright_version"]}`.\n"
+    md_content += f"* Analysis was executed on `{data["analysis_operating_system"]}`.\n"
+    analysis_remarks = data["analysis_remarks"]
+    for analysis_remark in analysis_remarks:
+        md_content += f"* {analysis_remark}\n"
+    return md_content
 
 def format_json_attribute_to_title(value):
     return value.replace("_", " ").capitalize().strip()
@@ -88,10 +100,11 @@ if __name__ == "__main__":
     print("[+] Load data...")
     data = load_data()
     print("[+] Generate MD content...")
+    analysis_remarks_and_tech_context_md_area_content = format_analysis_remarks_and_tech_context_md_area(data)
     header_values_md_area_content = format_header_values_md_area(data)
     support_level_md_area_content = format_support_level_md_area(data)
     print("[+] Update dashboard MD file...")
-    dashboard_content = DASHBOARD_MD_FILE_TEMPLATE % (header_values_md_area_content, support_level_md_area_content)
+    dashboard_content = DASHBOARD_MD_FILE_TEMPLATE % (analysis_remarks_and_tech_context_md_area_content, header_values_md_area_content, support_level_md_area_content)
     with open(DASHBOARD_MD_FILE, mode="w", encoding=DEFAULT_ENCODING) as f:
         f.write(dashboard_content)
     print(f"[V] File '{DASHBOARD_MD_FILE}' updated.")
