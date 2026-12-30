@@ -5,7 +5,9 @@ Gather the directives and verify the support on FIREFOX and CHROMIUM.
 
 import json
 import platform
+import random
 import re
+import string
 import sys
 import threading
 from dataclasses import asdict, dataclass, field
@@ -23,6 +25,7 @@ from playwright.sync_api import sync_playwright
 # Constants
 ########################################
 TEST_BROWSERS = ["firefox", "chromium"]
+DIRECTIVE_CANARY_TO_DETECT_FALSE_POSITIVE_SUPPORT = f"dummy-canary-{''.join(random.choices(string.ascii_lowercase, k=8))}"
 DIRECTIVES_TO_SKIP_BECAUSE_ARE_INVALID_NAMES = ["frobulate", "wildcards"]
 DENY_ALLOWLISTS_EXPRESSION = "()"
 EXECUTION_DATETIME_UTC = datetime.now(UTC).strftime("%Y-%m-%d %H:%M:%S")
@@ -282,7 +285,7 @@ def test_directive(playwright, browser_name: str, url: str, directive_name: str)
 
 
 if __name__ == "__main__":
-    current_git_commit_hash = "NA"
+    current_git_commit_hash = "NotSpecified"
     if len(sys.argv) == 2:
         current_git_commit_hash = sys.argv[1].strip()
     results = []
@@ -300,15 +303,24 @@ if __name__ == "__main__":
     print("[+] Local test web server started.")
     # Test directives
     print(f"[+] Test directives against browsers {"/".join(TEST_BROWSERS)}...")
+    analysis_remarks = []
     try:
         with sync_playwright() as p:
             for browser_name in TEST_BROWSERS:
+                # Test gathered directives
                 for directive in directives:
                     url = test_url_template % quote(directive.key, safe='')
                     test_result = test_directive(p, browser_name, url, directive.key)
                     browser_identifier = f"{test_result["browser_name"]}_{test_result["browser_version"]}"
                     directive.browsers_support[browser_identifier] = test_result["supported"]
                     directive.browsers_test_results[browser_identifier] = test_result
+                # Test a special dummy directive that do not exist in order to detect when a browser reply YES to support for non existing ones
+                directive_canary = PermissionsPolicyDirective(DIRECTIVE_CANARY_TO_DETECT_FALSE_POSITIVE_SUPPORT)
+                url = test_url_template % quote(directive_canary.key, safe='')
+                test_result = test_directive(p, browser_name, url, directive_canary.key)
+                print(f"Test result on '{browser_name}' for the dummary directive '{DIRECTIVE_CANARY_TO_DETECT_FALSE_POSITIVE_SUPPORT}': {test_result["supported"]}.")
+                if test_result["supported"]:
+                    analysis_remarks.append(f"{test_result["browser_name"].capitalize()} {test_result["browser_version"]} indicate support for non existing directive (tested with '{DIRECTIVE_CANARY_TO_DETECT_FALSE_POSITIVE_SUPPORT}') so results for this browser seems not accurate.")
     finally:
         server.shutdown()
         server.server_close()
@@ -328,6 +340,7 @@ if __name__ == "__main__":
         "playwright_version": version("playwright"),
         "current_git_commit_hash": current_git_commit_hash,
         "analysis_operating_system": get_os_info(),
+        "analysis_remarks": analysis_remarks,
         "analysis_data": [asdict(d) for d in ordered_directives],
         "permissions_policy_header_values": {}
     }

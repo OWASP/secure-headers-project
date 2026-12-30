@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - 'subprojects/permissions-policy-directives-analyzer/analyzer.py'
+      - 'ci/permissions_policy_directives_analyze_generate_dashboard.py'
   schedule:
       - cron: '0 1 * * 1'
 permissions: read-all     
