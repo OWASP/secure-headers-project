@@ -8,6 +8,9 @@ on:
   schedule:
     - cron: '0 0 * * 0'  
 permissions: read-all     
+concurrency:
+  cancel-in-progress: true
+  group: ${{ github.repository }}-${{ github.workflow }}-${{ github.ref }}
 jobs:
   build:
     runs-on: ubuntu-latest
